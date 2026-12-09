@@ -1,0 +1,13 @@
+STDOUT:
+[Q1_img_06a51b91_big.png] 灭@ = [ 4e0 5)X 一 3 （ 一 0 25 ） 0 ）
+[Q1_img_75c60392_big.png] 0 ） = （ 一 0 习 与
+[Q1_img_9befd023_big.png] 
+[Q1_img_b8f51d86_big.png] 0
+[Q1_stem1_7b279902_big.png] 1 1 + 0 5Z 司 ， 1 2
+[Q2_optA_7bd7733_big.png] 
+[Q2_optB_b056c02_big.png] 
+[Q2_optC_6a5dc47_big.png] 
+[Q2_optD_d89053f_big.png] 
+[Q2_stem_dfa3b161_big.png] ， 则 的 收 敛 域 为 序 列
+
+STDERR:

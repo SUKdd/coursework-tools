@@ -1,0 +1,1081 @@
+{
+ "title": "工程电磁场 · 第四次作业（第二章3）",
+ "questions": [
+  {
+   "no": 1,
+   "type": "单选题",
+   "qid": "question406301474",
+   "stem_text": "矢量磁位的旋度(▽×A)是(            )",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "磁感应强度",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "电位移矢量",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "磁场强度",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "电场强度",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 2,
+   "type": "单选题",
+   "qid": "question406301475",
+   "stem_text": "",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/859ada4b9153a25e36260534107dcf09.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "A",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "B",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "C",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "D",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": [
+    "images/img001.png"
+   ]
+  },
+  {
+   "no": 3,
+   "type": "单选题",
+   "qid": "question406301476",
+   "stem_text": "相同场源条件下，磁媒质中的磁感应强度是真空中磁感应强度的(     )",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "μr倍",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "1/μr倍",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "μ0倍",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "1/μ0倍",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 4,
+   "type": "单选题",
+   "qid": "question406301477",
+   "stem_text": "",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/6368864f23848978f5c332fb8848af21.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "A",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "B",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "C",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "D",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": [
+    "images/img002.png"
+   ]
+  },
+  {
+   "no": 5,
+   "type": "单选题",
+   "qid": "question406301479",
+   "stem_text": "在没有外磁场作用时，磁媒质中磁偶极矩的方向是(       )",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "同一的",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "随机的",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "两两平行的",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "相互垂直的",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 6,
+   "type": "单选题",
+   "qid": "question406301480",
+   "stem_text": "",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/c08083222e466cc95d34a31b54ee704f.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "A",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "B",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "C",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "D",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": [
+    "images/img003.png"
+   ]
+  },
+  {
+   "no": 7,
+   "type": "单选题",
+   "qid": "question406301481",
+   "stem_text": "",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/795207466b2e02f934dc8ce2bf3e24bf.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "A",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "B",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "C",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "D",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": [
+    "images/img004.png"
+   ]
+  },
+  {
+   "no": 8,
+   "type": "单选题",
+   "qid": "question406301482",
+   "stem_text": "",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/5745600df78b15624d4fc3a5fa533a42.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "A",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "B",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "C",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "D",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": [
+    "images/img005.png"
+   ]
+  },
+  {
+   "no": 9,
+   "type": "单选题",
+   "qid": "question406301483",
+   "stem_text": "",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/3c17c7680cec098054c84bb0310a5a89.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "A",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "B",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "C",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "D",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": [
+    "images/img006.png"
+   ]
+  },
+  {
+   "no": 10,
+   "type": "单选题",
+   "qid": "question406301484",
+   "stem_text": "",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/6d78278dfdd26ce12f6b709485582852.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "A",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "B",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "C",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "D",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": [
+    "images/img007.png"
+   ]
+  },
+  {
+   "no": 11,
+   "type": "单选题",
+   "qid": "question406301485",
+   "stem_text": "两根无限长平直输电线相距1m，回路电流I=2A，求图中P点处的磁感应强度。",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/69d61ca4d8cce6b445f37ef1bbc361e0.png",
+    "https://p.ananas.chaoxing.com/star3/origin/095d33ffd4a3f20600e3cc00e6572c04.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "0",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "T,方向向下",
+     "imgs": [
+      "https://mooc1-1.chaoxing.com/ananas/latex/p/228594"
+     ],
+     "local": [
+      "images/img010.png"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "T,方向向上",
+     "imgs": [
+      "https://mooc1-1.chaoxing.com/ananas/latex/p/228594"
+     ],
+     "local": [
+      "images/img011.png"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "A/m，方向向上",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/ca0aea046d910847ec4ca3e8808ca8e0.png"
+     ],
+     "local": [
+      "images/img012.png"
+     ]
+    }
+   ],
+   "stem_local": [
+    "images/img008.png",
+    "images/img009.png"
+   ]
+  },
+  {
+   "no": 12,
+   "type": "单选题",
+   "qid": "question406301486",
+   "stem_text": "求载流无限长同轴电缆外导体导体(b<r<c)产生的磁感应强度。",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/bbd2f365bc6671abdc0269ad06c3125f.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/03aebcada7895d6db1a3c251e954dac1.png"
+     ],
+     "local": [
+      "images/img014.png"
+     ]
+    },
+    {
+     "letter": "B",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/50b330036fec8ce5cb5a1180490826c9.png"
+     ],
+     "local": [
+      "images/img015.png"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/ed499735942de5644465eb3c5fb862ff.png"
+     ],
+     "local": [
+      "images/img016.png"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "0",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": [
+    "images/img013.png"
+   ]
+  },
+  {
+   "no": 13,
+   "type": "单选题",
+   "qid": "question406301487",
+   "stem_text": "求载流无限长同轴电缆外导体导体(r<a)产生的磁感应强度。",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/bbd2f365bc6671abdc0269ad06c3125f.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "",
+     "imgs": [
+      "https://p.cldisk.com/star3/origin/03aebcada7895d6db1a3c251e954dac1.png"
+     ],
+     "local": [
+      "images/img018.png"
+     ]
+    },
+    {
+     "letter": "B",
+     "text": "",
+     "imgs": [
+      "https://p.cldisk.com/star3/origin/50b330036fec8ce5cb5a1180490826c9.png"
+     ],
+     "local": [
+      "images/img019.png"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "",
+     "imgs": [
+      "https://p.cldisk.com/star3/origin/ed499735942de5644465eb3c5fb862ff.png"
+     ],
+     "local": [
+      "images/img020.png"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "0",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": [
+    "images/img017.png"
+   ]
+  },
+  {
+   "no": 14,
+   "type": "单选题",
+   "qid": "question406301488",
+   "stem_text": "两根无限长平直输电线相距1m，回路电流I=200A，求图中P点处的磁感应强度。",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/af41b7088c576392833133d4fa22e500.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "0",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "T,方向向下",
+     "imgs": [
+      "https://mooc1-1.chaoxing.com/ananas/latex/p/228594"
+     ],
+     "local": [
+      "images/img022.png"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "T,方向向上",
+     "imgs": [
+      "https://mooc1-1.chaoxing.com/ananas/latex/p/228594"
+     ],
+     "local": [
+      "images/img023.png"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "A/m，方向向上",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/ca0aea046d910847ec4ca3e8808ca8e0.png"
+     ],
+     "local": [
+      "images/img024.png"
+     ]
+    }
+   ],
+   "stem_local": [
+    "images/img021.png"
+   ]
+  },
+  {
+   "no": 15,
+   "type": "单选题",
+   "qid": "question406301489",
+   "stem_text": "恒定磁场的源是",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "A.恒定电流",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "B.交变电流",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "C.电荷",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "D.静电荷",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 6,
+   "type": "单选题",
+   "qid": "question406301490",
+   "stem_text": "6.下面关于磁力线的性质错误的说法是(       )",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "磁力线是闭合的曲线。",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "磁力线不能相交(除B=0外)。",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "闭合的磁力线与交链的电流呈右手螺旋关系。",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "磁力线可以相交。",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 17,
+   "type": "单选题",
+   "qid": "question406301491",
+   "stem_text": "磁场能量密度的单位为(  )",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "焦耳/米3",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "亨利/米3",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "安培/米3",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "伏特/米3",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 18,
+   "type": "单选题",
+   "qid": "question406301492",
+   "stem_text": "恒定磁场中不同磁媒质分界上的边界条件为(     )",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "Hln=H2n",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "Hlt=H2t",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "Bln=B2n",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "Blt=B2t",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 19,
+   "type": "单选题",
+   "qid": "question406301494",
+   "stem_text": "下面说法正确的是(      )",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "凡是有磁场的区域都存在磁场能量",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "仅在无源区域存在磁场能量",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "仅在有源区域存在磁场能量",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "在无源、有源区域均不存在磁场能量",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 20,
+   "type": "单选题",
+   "qid": "question406301495",
+   "stem_text": "在恒定磁场中下面正确的表达式是",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/9794b8cab9eb33cdf9813da9d682bee6.png"
+     ],
+     "local": [
+      "images/img025.png"
+     ]
+    },
+    {
+     "letter": "B",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/64582adf28b6741af18a24829b64f0cc.png"
+     ],
+     "local": [
+      "images/img026.png"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/6a1ce8255504cc62006390af5396ce01.png"
+     ],
+     "local": [
+      "images/img027.png"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/e5cbfe7bb840072c7b2b047c825a49f8.png"
+     ],
+     "local": [
+      "images/img028.png"
+     ]
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 21,
+   "type": "单选题",
+   "qid": "question406301496",
+   "stem_text": "是磁介质中的主要现象",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "极化",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "磁化",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "传导",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 22,
+   "type": "单选题",
+   "qid": "question406301497",
+   "stem_text": "无限长直导线上通过恒定电流为I，导线分别垂直或平行于磁介质交界面，如图所示，试求左侧介质2空间任意一点的磁场强度。",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/84e3379aaab38c5210fed1b061c4eca6.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/340d114fa5853525dfa4bbd9a2cc37e1.png"
+     ],
+     "local": [
+      "images/img030.png"
+     ]
+    },
+    {
+     "letter": "B",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/8b8d4e9844076a23c143b5feeb78e62b.png"
+     ],
+     "local": [
+      "images/img031.png"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/abd5bbb2de690c7eb0457dcd665ed905.png"
+     ],
+     "local": [
+      "images/img032.png"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/262a22d4ee91b367f215a2d968dc607d.png"
+     ],
+     "local": [
+      "images/img033.png"
+     ]
+    }
+   ],
+   "stem_local": [
+    "images/img029.png"
+   ]
+  },
+  {
+   "no": 23,
+   "type": "单选题",
+   "qid": "question406301498",
+   "stem_text": "无限长直导线上通过恒定电流为I，导线分别垂直或平行于磁介质交界面，如图所示，试求上半空间介质2中任意一点的磁感应强度。",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/3b46107562f3f01b4a55c0f92b479d8b.png"
+     ],
+     "local": [
+      "images/img034.png"
+     ]
+    },
+    {
+     "letter": "B",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/df12e672b4ee4cb52bc065f3bc29a603.png"
+     ],
+     "local": [
+      "images/img035.png"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/4fe5988a6f6623e32ea65a3f2c2ba18a.png"
+     ],
+     "local": [
+      "images/img036.png"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/af5c3f7ac139234852f95b18b4328e30.png"
+     ],
+     "local": [
+      "images/img037.png"
+     ]
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 24,
+   "type": "判断题",
+   "qid": "question406301499",
+   "stem_text": "磁矢位A既适用于有电流区域，又适用于无电流区域。",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "对",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "错",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 25,
+   "type": "判断题",
+   "qid": "question406301500",
+   "stem_text": "磁感应强度可用一系列有向曲线来表示，是一条闭合曲线，并且不相交。",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "对",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "错",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 26,
+   "type": "判断题",
+   "qid": "question406301501",
+   "stem_text": "标量磁位的应用不仅限于无源区，也适用有源区。",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "对",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "错",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 27,
+   "type": "判断题",
+   "qid": "question406301502",
+   "stem_text": "安培力可以用磁能量的空间变化率来计算。(  )",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "对",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "错",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 28,
+   "type": "判断题",
+   "qid": "question406301503",
+   "stem_text": "自感只与回路的几何形状、尺寸以及周围的磁介质有关，与电流无关。",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "对",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "错",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 29,
+   "type": "判断题",
+   "qid": "question406301504",
+   "stem_text": "磁通链与磁通不同，磁通链是指与某电流交链的磁通， 若交链 N 次，则磁通链增加 N  倍; 若部分交链，则必须给予适当的折扣。",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "对",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "错",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 30,
+   "type": "判断题",
+   "qid": "question406301505",
+   "stem_text": "磁场能量符合叠加原理。",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "对",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "错",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+\[\begin{array} {r} x(n)=(-0.5)^{n}u(n) \end{array}\]

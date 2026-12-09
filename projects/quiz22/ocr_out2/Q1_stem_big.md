@@ -1,0 +1,1 @@
+\begin{align*}X(Z)=\frac{1}{1+0.5Z^{-1}},|Z|<\frac{1}{2}\end{align*}

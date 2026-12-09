@@ -1,0 +1,142 @@
+[
+ {
+  "n": 1,
+  "type": "单选题",
+  "mine": "D",
+  "right": "D",
+  "score": "5"
+ },
+ {
+  "n": 2,
+  "type": "单选题",
+  "mine": "C",
+  "right": "C",
+  "score": "5"
+ },
+ {
+  "n": 3,
+  "type": "单选题",
+  "mine": "C",
+  "right": "C",
+  "score": "5"
+ },
+ {
+  "n": 4,
+  "type": "单选题",
+  "mine": "A",
+  "right": "A",
+  "score": "5"
+ },
+ {
+  "n": 5,
+  "type": "单选题",
+  "mine": "C",
+  "right": "C",
+  "score": "5"
+ },
+ {
+  "n": 6,
+  "type": "单选题",
+  "mine": "B",
+  "right": "B",
+  "score": "5"
+ },
+ {
+  "n": 7,
+  "type": "单选题",
+  "mine": "B",
+  "right": "B",
+  "score": "5"
+ },
+ {
+  "n": 8,
+  "type": "单选题",
+  "mine": "A",
+  "right": "A",
+  "score": "5"
+ },
+ {
+  "n": 9,
+  "type": "单选题",
+  "mine": "A",
+  "right": "A",
+  "score": "5"
+ },
+ {
+  "n": 10,
+  "type": "单选题",
+  "mine": "A",
+  "right": "A",
+  "score": "5"
+ },
+ {
+  "n": 11,
+  "type": "单选题",
+  "mine": "B",
+  "right": "B",
+  "score": "5"
+ },
+ {
+  "n": 12,
+  "type": "单选题",
+  "mine": "A",
+  "right": "A",
+  "score": "5"
+ },
+ {
+  "n": 13,
+  "type": "单选题",
+  "mine": "D",
+  "right": "D",
+  "score": "5"
+ },
+ {
+  "n": 14,
+  "type": "判断题",
+  "mine": "错",
+  "right": "错",
+  "score": "5"
+ },
+ {
+  "n": 15,
+  "type": "判断题",
+  "mine": "对",
+  "right": "对",
+  "score": "5"
+ },
+ {
+  "n": 16,
+  "type": "判断题",
+  "mine": "错",
+  "right": "错",
+  "score": "5"
+ },
+ {
+  "n": 17,
+  "type": "判断题",
+  "mine": "对",
+  "right": "对",
+  "score": "5"
+ },
+ {
+  "n": 18,
+  "type": "判断题",
+  "mine": "错",
+  "right": "错",
+  "score": "5"
+ },
+ {
+  "n": 19,
+  "type": "判断题",
+  "mine": "对",
+  "right": "对",
+  "score": "5"
+ },
+ {
+  "n": 20,
+  "type": "判断题",
+  "mine": "对",
+  "right": "对",
+  "score": "5"
+ }
+]

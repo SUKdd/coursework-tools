@@ -1,0 +1,226 @@
+[
+ {
+  "n": 1,
+  "type": "单选题",
+  "mine": "C",
+  "right": "C",
+  "score": "3.1"
+ },
+ {
+  "n": 2,
+  "type": "单选题",
+  "mine": "B",
+  "right": "C",
+  "score": "0"
+ },
+ {
+  "n": 3,
+  "type": "单选题",
+  "mine": "D",
+  "right": "D",
+  "score": "3.1"
+ },
+ {
+  "n": 4,
+  "type": "单选题",
+  "mine": "C",
+  "right": "C",
+  "score": "3.1"
+ },
+ {
+  "n": 5,
+  "type": "单选题",
+  "mine": "A",
+  "right": "A",
+  "score": "3.1"
+ },
+ {
+  "n": 6,
+  "type": "单选题",
+  "mine": "B",
+  "right": "B",
+  "score": "3.1"
+ },
+ {
+  "n": 7,
+  "type": "单选题",
+  "mine": "B",
+  "right": "B",
+  "score": "3.1"
+ },
+ {
+  "n": 8,
+  "type": "单选题",
+  "mine": "A",
+  "right": "B",
+  "score": "0"
+ },
+ {
+  "n": 9,
+  "type": "单选题",
+  "mine": "C",
+  "right": "C",
+  "score": "3.1"
+ },
+ {
+  "n": 10,
+  "type": "单选题",
+  "mine": "D",
+  "right": "D",
+  "score": "3.1"
+ },
+ {
+  "n": 11,
+  "type": "单选题",
+  "mine": "D",
+  "right": "D",
+  "score": "3.1"
+ },
+ {
+  "n": 12,
+  "type": "单选题",
+  "mine": "B",
+  "right": "B",
+  "score": "3.1"
+ },
+ {
+  "n": 13,
+  "type": "单选题",
+  "mine": "B",
+  "right": "B",
+  "score": "3.1"
+ },
+ {
+  "n": 14,
+  "type": "单选题",
+  "mine": "A",
+  "right": "A",
+  "score": "3.1"
+ },
+ {
+  "n": 15,
+  "type": "单选题",
+  "mine": "A",
+  "right": "A",
+  "score": "3.1"
+ },
+ {
+  "n": 16,
+  "type": "单选题",
+  "mine": "D",
+  "right": "D",
+  "score": "3.1"
+ },
+ {
+  "n": 17,
+  "type": "单选题",
+  "mine": "C",
+  "right": "C",
+  "score": "3.1"
+ },
+ {
+  "n": 18,
+  "type": "单选题",
+  "mine": "A",
+  "right": "B",
+  "score": "0"
+ },
+ {
+  "n": 19,
+  "type": "单选题",
+  "mine": "B",
+  "right": "B",
+  "score": "3.1"
+ },
+ {
+  "n": 20,
+  "type": "单选题",
+  "mine": "A",
+  "right": "A",
+  "score": "3.1"
+ },
+ {
+  "n": 21,
+  "type": "单选题",
+  "mine": "B",
+  "right": "B",
+  "score": "3.1"
+ },
+ {
+  "n": 22,
+  "type": "单选题",
+  "mine": "C",
+  "right": "D",
+  "score": "0"
+ },
+ {
+  "n": 23,
+  "type": "单选题",
+  "mine": "A",
+  "right": "A",
+  "score": "3.1"
+ },
+ {
+  "n": 24,
+  "type": "单选题",
+  "mine": "C",
+  "right": "C",
+  "score": "3.1"
+ },
+ {
+  "n": 25,
+  "type": "单选题",
+  "mine": "B",
+  "right": "B",
+  "score": "3.2"
+ },
+ {
+  "n": 26,
+  "type": "判断题",
+  "mine": "对",
+  "right": "对",
+  "score": "3.2"
+ },
+ {
+  "n": 27,
+  "type": "判断题",
+  "mine": "错",
+  "right": "错",
+  "score": "3.2"
+ },
+ {
+  "n": 28,
+  "type": "判断题",
+  "mine": "对",
+  "right": "对",
+  "score": "3.2"
+ },
+ {
+  "n": 29,
+  "type": "判断题",
+  "mine": "对",
+  "right": "对",
+  "score": "3.2"
+ },
+ {
+  "n": 30,
+  "type": "判断题",
+  "mine": "对",
+  "right": "对",
+  "score": "3.2"
+ },
+ {
+  "n": 31,
+  "type": "判断题",
+  "mine": "对",
+  "right": "对",
+  "score": "3.2"
+ },
+ {
+  "n": 32,
+  "type": "判断题",
+  "mine": "错",
+  "right": "错",
+  "score": "3.2"
+ }
+]

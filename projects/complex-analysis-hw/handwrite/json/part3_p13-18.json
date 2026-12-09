@@ -1,0 +1,929 @@
+{
+ "source_pdf": "C:\\Users\\SKDD.I5-14600KF-SKDD\\Desktop\\20026学习‘\\复变函数与积分变换作业 (1).pdf",
+ "part": "part3",
+ "page_range": [
+  13,
+  18
+ ],
+ "page_count": 6,
+ "page_size": [
+  841.92,
+  595.32
+ ],
+ "orientation": "landscape",
+ "coordinate_system": {
+  "origin": "top-left",
+  "x_axis": "right",
+  "y_axis": "down",
+  "unit": "pt",
+  "note": "与 PyMuPDF/fitz 页面坐标一致：y 从页面顶部向下增大；不是 PDF 原生的左下角原点"
+ },
+ "anchor_semantics": "anchor 为第一行文字的基线点，不是文本框上沿；anchor_mode=left_baseline 时从该 x 向右排，center_baseline 时以该 x 为水平中心",
+ "style": {
+  "ink": "#14204A",
+  "opacity": 1.0,
+  "font_priority": [
+   "STXingkai",
+   "STKaiti",
+   "KaiTi",
+   "FangSong"
+  ],
+  "body_size_rule": "约答题区行高的 62%",
+  "jitter": {
+   "rotate_deg": 2.5,
+   "baseline_pt": 0.6,
+   "tracking_pct": 4
+  },
+  "padding_pt": 3
+ },
+ "markup": {
+  "sup": "^{...}",
+  "sub": "_{...}",
+  "note": "^{} 上标、_{} 下标（可嵌套）；答案里的 \\n 是人工断行，宽度不够时请在 max_width 内自动折行；‘　’为全角缩进"
+ },
+ "layout": {
+  "columns": {
+   "left": [
+    72,
+    410
+   ],
+   "seam": 421,
+   "right": [
+    431.5,
+    790
+   ]
+  },
+  "footer_page_no_y": [
+   535,
+   545
+  ],
+  "max_write_y": 520,
+  "note": "A4 横向双栏；书写不得越过 y≈520（页脚页码在 y≈540）"
+ },
+ "warnings": [
+  "所有 box 已避开印刷题干、题号、公式与边框；不需要再避让",
+  "若换行总高超过 max_height，请缩小字号，绝对不要把首行基线下移压印刷内容",
+  "box 的 y 上限/下列各自的 note 给出了相邻印刷元素的实测坐标，可用于二次核对"
+ ],
+ "revision_notes": [],
+ "items": [
+  {
+   "page": 13,
+   "q": "1、2",
+   "section": "4.1 复变函数项级数（判别敛散性，收敛者指明条件/绝对收敛）",
+   "kind": "solution",
+   "answer": "1．Re u_n = 1/n，Σ1/n 为调和级数且发散，\n　　故原级数发散（虚部 Σ1/n² 收敛，不影响结论）\n2．部分和 A_n = Σ i^k 有界，1/n 单调趋于 0，\n　　由 Dirichlet 判别法知级数收敛；但\n　　Σ|i^{n}/n| = Σ1/n 发散，故条件收敛",
+   "box": [
+    72.0,
+    212.0,
+    410.0,
+    310.0
+   ],
+   "anchor": [
+    72.0,
+    226.0
+   ],
+   "anchor_mode": "left_baseline",
+   "align": "left",
+   "max_width": 338.0,
+   "max_height": 98.0,
+   "font_size": 12.0,
+   "line_height": 19.5,
+   "est_lines": 5,
+   "est_total_height": 97.5,
+   "note": "左栏第1、2题正下方：印刷墨迹底 y=208.2，第3题 Σ 顶 y=319.8，区间 212–310 干净"
+  },
+  {
+   "page": 13,
+   "q": "3、4",
+   "section": "4.1 复变函数项级数",
+   "kind": "solution",
+   "answer": "3．q = (6+8i)/11，|q| = 10/11 < 1，故绝对收敛\n4．cos(in) = cosh n = (e^{n} + e^{-n})/2，无界，\n　　通项不趋于 0，故级数发散",
+   "box": [
+    72.0,
+    362.0,
+    410.0,
+    520.0
+   ],
+   "anchor": [
+    72.0,
+    376.0
+   ],
+   "anchor_mode": "left_baseline",
+   "align": "left",
+   "max_width": 338.0,
+   "max_height": 158.0,
+   "font_size": 12.0,
+   "line_height": 19.5,
+   "est_lines": 3,
+   "est_total_height": 58.5,
+   "note": "左栏第3、4题正下方：印刷墨迹底 y=348.2，可写到 y≈520"
+  },
+  {
+   "page": 13,
+   "q": "1、2",
+   "section": "4.2 幂级数（求收敛半径 R）",
+   "kind": "solution",
+   "answer": "1．ρ = lim (2^{n}/n)^{1/n} = 2，R = 1/ρ = 1/2\n2．a_n = 3^{n}/n!，\n　　R = lim |a_n/a_{n+1}| = lim (n+1)/3 = +∞",
+   "box": [
+    431.5,
+    192.0,
+    783.5,
+    317.0
+   ],
+   "anchor": [
+    431.5,
+    206.0
+   ],
+   "anchor_mode": "left_baseline",
+   "align": "left",
+   "max_width": 352.0,
+   "max_height": 125.0,
+   "font_size": 12.0,
+   "line_height": 19.5,
+   "est_lines": 3,
+   "est_total_height": 58.5,
+   "note": "右栏第1、2题正下方：印刷墨迹底 y=188.5，第3题 Σ 顶 y=329，区间 192–317 干净"
+  },
+  {
+   "page": 13,
+   "q": "3",
+   "section": "4.2 幂级数（求收敛半径 R）",
+   "kind": "solution",
+   "answer": "3．a_n = n!/n^{n}，\n　　R = lim |a_n/a_{n+1}| = lim ((n+1)/n)^{n} = e",
+   "box": [
+    431.5,
+    364.0,
+    783.5,
+    520.0
+   ],
+   "anchor": [
+    431.5,
+    378.0
+   ],
+   "anchor_mode": "left_baseline",
+   "align": "left",
+   "max_width": 352.0,
+   "max_height": 156.0,
+   "font_size": 12.0,
+   "line_height": 19.5,
+   "est_lines": 2,
+   "est_total_height": 39.0,
+   "note": "右栏第3题正下方：印刷墨迹底 y=357.2，可写到 y≈520"
+  },
+  {
+   "page": 14,
+   "q": "1(1) 0<|z|<1",
+   "section": "4.4 洛朗级数 第 1 题",
+   "kind": "solution",
+   "answer": "f = -2/(z-1) + 3/(z-2) = 2/(1-z) - (3/2)·1/(1-z/2)\n= 2Σz^{n} - (3/2)Σ(z/2)^{n}\n= Σ[2 - 3/2^{n+1}]z^{n}　(n = 0,1,2,...)",
+   "box": [
+    72.0,
+    180.0,
+    410.0,
+    247.0
+   ],
+   "anchor": [
+    72.0,
+    194.0
+   ],
+   "anchor_mode": "left_baseline",
+   "align": "left",
+   "max_width": 338.0,
+   "max_height": 67.0,
+   "font_size": 11.6,
+   "line_height": 18.5,
+   "est_lines": 3,
+   "est_total_height": 55.5,
+   "note": "紧贴（1）小问下方，下一行印刷（2）在 y≈253，行高需压到 18.5"
+  },
+  {
+   "page": 14,
+   "q": "1(2) 1<|z|<2",
+   "section": "4.4 洛朗级数 第 1 题",
+   "kind": "solution",
+   "answer": "-2/(z-1) = -(2/z)·1/(1-1/z) = -2Σz^{-n-1}\n3/(z-2) = -(3/2)·1/(1-z/2) = -(3/2)Σ(z/2)^{n}\nf = -2Σz^{-n-1} - (3/2)Σ(z/2)^{n}",
+   "box": [
+    72.0,
+    274.0,
+    410.0,
+    373.0
+   ],
+   "anchor": [
+    72.0,
+    288.0
+   ],
+   "anchor_mode": "left_baseline",
+   "align": "left",
+   "max_width": 338.0,
+   "max_height": 99.0,
+   "font_size": 12.0,
+   "line_height": 19.5,
+   "est_lines": 3,
+   "est_total_height": 58.5,
+   "note": "（2）小问下方空白；下一印刷（3）在 y≈379"
+  },
+  {
+   "page": 14,
+   "q": "1(3) 1<|z-2|<+∞",
+   "section": "4.4 洛朗级数 第 1 题",
+   "kind": "solution",
+   "answer": "-2/(z-1) = -2/(z-2)·1/(1+1/(z-2))\n= -2Σ(-1)^{n}(z-2)^{-n-1}　(|z-2|>1)\nf = 1/(z-2) + 2Σ_{n≥1}(-1)^{n+1}(z-2)^{-n-1}",
+   "box": [
+    72.0,
+    398.0,
+    410.0,
+    520.0
+   ],
+   "anchor": [
+    72.0,
+    412.0
+   ],
+   "anchor_mode": "left_baseline",
+   "align": "left",
+   "max_width": 338.0,
+   "max_height": 122.0,
+   "font_size": 12.0,
+   "line_height": 19.5,
+   "est_lines": 3,
+   "est_total_height": 58.5,
+   "note": "左栏最下方空白，可写至 y≈520"
+  },
+  {
+   "page": 14,
+   "q": "1(4) 2<|z+1|<3",
+   "section": "4.4 洛朗级数 第 1 题",
+   "kind": "solution",
+   "answer": "w = z+1，f = w/((w-2)(w-3)) = -2/(w-2)+3/(w-3)\n-2/(w-2) = -(2/w)·1/(1-2/w) = -Σ2^{n+1}w^{-n-1}　(|w|>2)\n3/(w-3) = -1/(1-w/3) = -Σ(w/3)^{n}　(|w|<3)\nf = -Σ2^{n+1}(z+1)^{-n-1} - Σ((z+1)/3)^{n}",
+   "box": [
+    431.5,
+    114.0,
+    783.5,
+    210.0
+   ],
+   "anchor": [
+    431.5,
+    128.0
+   ],
+   "anchor_mode": "left_baseline",
+   "align": "left",
+   "max_width": 352.0,
+   "max_height": 96.0,
+   "font_size": 11.4,
+   "line_height": 18.0,
+   "est_lines": 4,
+   "est_total_height": 72.0,
+   "note": "右栏顶部（4）小问下方，下一印刷“2.”在 y≈216；首行与印刷行留 8pt 以上间隙"
+  },
+  {
+   "page": 14,
+   "q": "2(1) 0<|z|<1",
+   "section": "4.4 洛朗级数 第 2 题",
+   "kind": "solution",
+   "answer": "1/(1-z)² = Σ(n+1)z^{n}　(|z|<1)\nf = (1/z)Σ(n+1)z^{n} = Σ(n+1)z^{n-1}\n= 1/z + 2 + 3z + 4z² + ...",
+   "box": [
+    431.5,
+    272.0,
+    783.5,
+    373.0
+   ],
+   "anchor": [
+    431.5,
+    286.0
+   ],
+   "anchor_mode": "left_baseline",
+   "align": "left",
+   "max_width": 352.0,
+   "max_height": 101.0,
+   "font_size": 12.0,
+   "line_height": 19.5,
+   "est_lines": 3,
+   "est_total_height": 58.5,
+   "note": "（1）小问下方；下一印刷（2）在 y≈379"
+  },
+  {
+   "page": 14,
+   "q": "2(2) 0<|z-1|<1",
+   "section": "4.4 洛朗级数 第 2 题",
+   "kind": "solution",
+   "answer": "u = z-1，f = 1/(u²(1+u)) = u^{-2}·Σ(-1)^{n}u^{n}\n= 1/(z-1)² - 1/(z-1) + 1 - (z-1) + ...\n　(0<|z-1|<1)",
+   "box": [
+    431.5,
+    398.0,
+    783.5,
+    520.0
+   ],
+   "anchor": [
+    431.5,
+    412.0
+   ],
+   "anchor_mode": "left_baseline",
+   "align": "left",
+   "max_width": 352.0,
+   "max_height": 122.0,
+   "font_size": 12.0,
+   "line_height": 19.5,
+   "est_lines": 3,
+   "est_total_height": 58.5,
+   "note": "右栏最下方空白"
+  },
+  {
+   "page": 15,
+   "q": "1（幂级数 Σ(3-4i)^n z^n 的收敛半径）",
+   "section": "一、填空题",
+   "kind": "fill_blank",
+   "answer": "1/5",
+   "box": [
+    268.0,
+    150.0,
+    330.0,
+    165.0
+   ],
+   "anchor": [
+    299.0,
+    163.5
+   ],
+   "anchor_mode": "center_baseline",
+   "align": "center",
+   "max_width": 62.0,
+   "max_height": 15.0,
+   "font_size": 12.0,
+   "line_height": 15.0,
+   "est_lines": 1,
+   "est_total_height": 15.0,
+   "note": "写在印刷横线“R = ______”正上方，基线落在横线上方约 2pt，不得越出横线两端"
+  },
+  {
+   "page": 15,
+   "q": "2（收敛半径 R）",
+   "section": "一、填空题",
+   "kind": "fill_blank",
+   "answer": "2",
+   "box": [
+    152.0,
+    228.0,
+    204.0,
+    243.0
+   ],
+   "anchor": [
+    178.0,
+    241.5
+   ],
+   "anchor_mode": "center_baseline",
+   "align": "center",
+   "max_width": 52.0,
+   "max_height": 15.0,
+   "font_size": 12.0,
+   "line_height": 15.0,
+   "est_lines": 1,
+   "est_total_height": 15.0,
+   "note": "同第 1 题，写在横线中段"
+  },
+  {
+   "page": 15,
+   "q": "1（lim a_n，a_n = ((-1)^n+(n+1)i)/n）",
+   "section": "二、选择题",
+   "kind": "choice",
+   "answer": "C",
+   "box": [
+    322.0,
+    279.0,
+    356.0,
+    294.0
+   ],
+   "anchor": [
+    339.0,
+    291.0
+   ],
+   "anchor_mode": "center_baseline",
+   "align": "center",
+   "max_width": 34.0,
+   "max_height": 15.0,
+   "font_size": 13.0,
+   "line_height": 15.0,
+   "est_lines": 1,
+   "est_total_height": 15.0,
+   "note": "写进印刷的（　）括号内，不得压括号线"
+  },
+  {
+   "page": 15,
+   "q": "2（条件收敛的级数）",
+   "section": "二、选择题",
+   "kind": "choice",
+   "answer": "C",
+   "box": [
+    238.0,
+    324.6,
+    272.0,
+    339.6
+   ],
+   "anchor": [
+    255.0,
+    336.6
+   ],
+   "anchor_mode": "center_baseline",
+   "align": "center",
+   "max_width": 34.0,
+   "max_height": 15.0,
+   "font_size": 13.0,
+   "line_height": 15.0,
+   "est_lines": 1,
+   "est_total_height": 15.0,
+   "note": "写进印刷括号内"
+  },
+  {
+   "page": 15,
+   "q": "3（绝对收敛的级数）",
+   "section": "二、选择题",
+   "kind": "choice",
+   "answer": "D",
+   "box": [
+    238.0,
+    387.0,
+    272.0,
+    402.0
+   ],
+   "anchor": [
+    255.0,
+    399.0
+   ],
+   "anchor_mode": "center_baseline",
+   "align": "center",
+   "max_width": 34.0,
+   "max_height": 15.0,
+   "font_size": 13.0,
+   "line_height": 15.0,
+   "est_lines": 1,
+   "est_total_height": 15.0,
+   "note": "写进印刷括号内"
+  },
+  {
+   "page": 15,
+   "q": "4（ΣC_n(z-2)^n 在 z=-1 收敛，问 z=3 处）",
+   "section": "二、选择题（右栏）",
+   "kind": "choice",
+   "answer": "A",
+   "box": [
+    706.0,
+    105.0,
+    740.0,
+    120.0
+   ],
+   "anchor": [
+    723.0,
+    117.0
+   ],
+   "anchor_mode": "center_baseline",
+   "align": "center",
+   "max_width": 34.0,
+   "max_height": 15.0,
+   "font_size": 13.0,
+   "line_height": 15.0,
+   "est_lines": 1,
+   "est_total_height": 15.0,
+   "note": "写进印刷括号内"
+  },
+  {
+   "page": 15,
+   "q": "5（在 z=3 发散，必在何处发散）",
+   "section": "二、选择题（右栏）",
+   "kind": "choice",
+   "answer": "C",
+   "box": [
+    678.0,
+    183.0,
+    712.0,
+    198.0
+   ],
+   "anchor": [
+    695.0,
+    195.0
+   ],
+   "anchor_mode": "center_baseline",
+   "align": "center",
+   "max_width": 34.0,
+   "max_height": 15.0,
+   "font_size": 13.0,
+   "line_height": 15.0,
+   "est_lines": 1,
+   "est_total_height": 15.0,
+   "note": "写进印刷括号内"
+  },
+  {
+   "page": 15,
+   "q": "(1) 0<|z|<1",
+   "section": "三、解答题（f(z)=(z+7)/((z+1)(z-2))）",
+   "kind": "solution",
+   "answer": "f = -2/(z+1) + 3/(z-2)\n-2/(z+1) = -2Σ(-1)^{n}z^{n}；3/(z-2) = -(3/2)Σ(z/2)^{n}\nf = Σ[-2(-1)^{n} - 3/2^{n+1}]z^{n}　(0<|z|<1)",
+   "box": [
+    431.5,
+    332.0,
+    783.5,
+    405.0
+   ],
+   "anchor": [
+    431.5,
+    346.0
+   ],
+   "anchor_mode": "left_baseline",
+   "align": "left",
+   "max_width": 352.0,
+   "max_height": 73.0,
+   "font_size": 11.8,
+   "line_height": 19.0,
+   "est_lines": 3,
+   "est_total_height": 57.0,
+   "note": "右栏（1）小问下方，下一印刷（2）在 y≈411"
+  },
+  {
+   "page": 15,
+   "q": "(2) 1<|z|<2",
+   "section": "三、解答题（同一函数）",
+   "kind": "solution",
+   "answer": "-2/(z+1) = -(2/z)·1/(1+1/z) = -2Σ(-1)^{n}z^{-n-1}\nf = -2Σ(-1)^{n}z^{-n-1} - (3/2)Σ(z/2)^{n}\n　(1<|z|<2)",
+   "box": [
+    431.5,
+    428.0,
+    783.5,
+    520.0
+   ],
+   "anchor": [
+    431.5,
+    442.0
+   ],
+   "anchor_mode": "left_baseline",
+   "align": "left",
+   "max_width": 352.0,
+   "max_height": 92.0,
+   "font_size": 11.8,
+   "line_height": 19.0,
+   "est_lines": 3,
+   "est_total_height": 57.0,
+   "note": "第 15 页本栏最后空白，可写至 y≈520"
+  },
+  {
+   "page": 16,
+   "q": "(3) 2<|z|<+∞",
+   "section": "三、解答题续（圆环域展开）",
+   "kind": "solution",
+   "answer": "-2/(z+1) = -(2/z)·1/(1+1/z) = -2Σ(-1)^{n}z^{-n-1}\n3/(z-2) = (3/z)·1/(1-2/z) = 3Σ2^{n}z^{-n-1}\nf = Σ[3·2^{n} - 2(-1)^{n}]z^{-n-1}　(2<|z|<∞)",
+   "box": [
+    72.0,
+    112.0,
+    410.0,
+    308.0
+   ],
+   "anchor": [
+    72.0,
+    126.0
+   ],
+   "anchor_mode": "left_baseline",
+   "align": "left",
+   "max_width": 338.0,
+   "max_height": 196.0,
+   "font_size": 12.0,
+   "line_height": 19.5,
+   "est_lines": 3,
+   "est_total_height": 58.5,
+   "note": "左栏顶部（3）小问下方大片空白，下一印刷（4）在 y≈314"
+  },
+  {
+   "page": 16,
+   "q": "(4) 0<|z-1|<1",
+   "section": "三、解答题续（圆环域展开）",
+   "kind": "solution",
+   "answer": "u = z-1，f = -2/(u+2) + 3/(u-1)\n-2/(u+2) = -Σ(-1)^{n}(u/2)^{n}；3/(u-1) = -3Σu^{n}\nf = -3Σ(z-1)^{n} - Σ(-1)^{n}((z-1)/2)^{n}",
+   "box": [
+    72.0,
+    324.0,
+    410.0,
+    520.0
+   ],
+   "anchor": [
+    72.0,
+    338.0
+   ],
+   "anchor_mode": "left_baseline",
+   "align": "left",
+   "max_width": 338.0,
+   "max_height": 196.0,
+   "font_size": 12.0,
+   "line_height": 19.5,
+   "est_lines": 3,
+   "est_total_height": 58.5,
+   "note": "左栏下部（4）小问下方，可写至 y≈520"
+  },
+  {
+   "page": 16,
+   "q": "(5) 2<|z-1|<+∞",
+   "section": "三、解答题续（圆环域展开）",
+   "kind": "solution",
+   "answer": "-2/(u+2) = -(2/u)·1/(1+2/u) = -2Σ(-2)^{n}u^{-n-1}\n3/(u-1) = (3/u)·1/(1-1/u) = 3Σu^{-n-1}\nf = Σ[3 - 2(-2)^{n}](z-1)^{-n-1}　(2<|z-1|<∞)",
+   "box": [
+    431.5,
+    112.0,
+    783.5,
+    264.0
+   ],
+   "anchor": [
+    431.5,
+    126.0
+   ],
+   "anchor_mode": "left_baseline",
+   "align": "left",
+   "max_width": 352.0,
+   "max_height": 152.0,
+   "font_size": 12.0,
+   "line_height": 19.5,
+   "est_lines": 3,
+   "est_total_height": 58.5,
+   "note": "右栏顶部（5）小问下方，下一印刷（6）在 y≈270"
+  },
+  {
+   "page": 16,
+   "q": "(6) 1<|z+2|<4",
+   "section": "三、解答题续（圆环域展开）",
+   "kind": "solution",
+   "answer": "v = z+2，f = -(4/5)/(v+1) + (9/5)/(v-4)\n-(4/5)/(v+1) = -(4/5)Σ(-1)^{n}v^{-n-1}　(|v|>1)\n(9/5)/(v-4) = -(9/20)Σ(v/4)^{n}　(|v|<4)\nf = -(4/5)Σ(-1)^{n}(z+2)^{-n-1} - (9/20)Σ((z+2)/4)^{n}",
+   "box": [
+    431.5,
+    278.0,
+    783.5,
+    520.0
+   ],
+   "anchor": [
+    431.5,
+    292.0
+   ],
+   "anchor_mode": "left_baseline",
+   "align": "left",
+   "max_width": 352.0,
+   "max_height": 242.0,
+   "font_size": 12.0,
+   "line_height": 19.5,
+   "est_lines": 4,
+   "est_total_height": 78.0,
+   "note": "右栏下部（6）小问下方，空白很大"
+  },
+  {
+   "page": 17,
+   "q": "1（f(t)=δ(t)+½[δ(t-t0)+δ(t+t0)] 的傅氏变换）",
+   "section": "7.3 单位脉冲函数",
+   "kind": "solution",
+   "answer": "F(ω) = F[δ(t)] + ½F[δ(t-t_{0})] + ½F[δ(t+t_{0})]\n= 1 + ½(e^{-jωt_{0}} + e^{jωt_{0}}) = 1 + cos ωt_{0}",
+   "box": [
+    72.0,
+    188.0,
+    410.0,
+    322.0
+   ],
+   "anchor": [
+    72.0,
+    202.0
+   ],
+   "anchor_mode": "left_baseline",
+   "align": "left",
+   "max_width": 338.0,
+   "max_height": 134.0,
+   "font_size": 12.0,
+   "line_height": 19.5,
+   "est_lines": 2,
+   "est_total_height": 39.0,
+   "note": "左栏第 1 题下方，下一印刷第 2 题在 y≈328"
+  },
+  {
+   "page": 17,
+   "q": "2（已知 F(ω)=π[δ(ω+ω0)+δ(ω-ω0)]，求 f(t)）",
+   "section": "7.3 单位脉冲函数",
+   "kind": "solution",
+   "answer": "f(t) = ½(e^{-jω_{0}t} + e^{jω_{0}t}) = cos ω_{0}t\n（由 1/2π·π[δ(ω+ω_{0})+δ(ω-ω_{0})] 反演）",
+   "box": [
+    72.0,
+    378.0,
+    410.0,
+    520.0
+   ],
+   "anchor": [
+    72.0,
+    392.0
+   ],
+   "anchor_mode": "left_baseline",
+   "align": "left",
+   "max_width": 338.0,
+   "max_height": 142.0,
+   "font_size": 12.0,
+   "line_height": 19.5,
+   "est_lines": 2,
+   "est_total_height": 39.0,
+   "note": "左栏第 2 题下方大片空白"
+  },
+  {
+   "page": 17,
+   "q": "1（f(t)=sin t cos t）",
+   "section": "7.4 广义傅里叶变换",
+   "kind": "solution",
+   "answer": "f(t) = ½sin2t\nF(ω) = ½·(π/j)[δ(ω-2) - δ(ω+2)]\n= (π/2j)[δ(ω-2) - δ(ω+2)]",
+   "box": [
+    431.5,
+    158.0,
+    783.5,
+    295.0
+   ],
+   "anchor": [
+    431.5,
+    172.0
+   ],
+   "anchor_mode": "left_baseline",
+   "align": "left",
+   "max_width": 352.0,
+   "max_height": 137.0,
+   "font_size": 12.0,
+   "line_height": 19.5,
+   "est_lines": 3,
+   "est_total_height": 58.5,
+   "note": "右栏第 1 题下方，下一印刷第 2 题在 y≈301"
+  },
+  {
+   "page": 17,
+   "q": "2（f(t)=cos²3t）",
+   "section": "7.4 广义傅里叶变换",
+   "kind": "solution",
+   "answer": "f(t) = (1 + cos6t)/2\nF(ω) = πδ(ω) + (π/2)[δ(ω-6) + δ(ω+6)]",
+   "box": [
+    431.5,
+    320.0,
+    783.5,
+    520.0
+   ],
+   "anchor": [
+    431.5,
+    334.0
+   ],
+   "anchor_mode": "left_baseline",
+   "align": "left",
+   "max_width": 352.0,
+   "max_height": 200.0,
+   "font_size": 12.0,
+   "line_height": 19.5,
+   "est_lines": 2,
+   "est_total_height": 39.0,
+   "note": "右栏第 2 题下方大片空白"
+  },
+  {
+   "page": 18,
+   "q": "(1) f(t)=3e^{-2t}-2e^{-t} (t≥0)，其余为 0",
+   "section": "7.5 傅里叶变换的性质",
+   "kind": "solution",
+   "answer": "F(ω) = ∫_{0}^{+∞}(3e^{-2t} - 2e^{-t})e^{-jωt}dt\n= 3/(2+jω) - 2/(1+jω)",
+   "box": [
+    72.0,
+    188.0,
+    410.0,
+    275.0
+   ],
+   "anchor": [
+    72.0,
+    202.0
+   ],
+   "anchor_mode": "left_baseline",
+   "align": "left",
+   "max_width": 338.0,
+   "max_height": 87.0,
+   "font_size": 12.0,
+   "line_height": 19.5,
+   "est_lines": 2,
+   "est_total_height": 39.0,
+   "note": "左栏（1）小题分段函数下方，下一印刷（2）在 y≈281"
+  },
+  {
+   "page": 18,
+   "q": "(2) f(t)=e^{2jt}u(t)",
+   "section": "7.5 傅里叶变换的性质",
+   "kind": "solution",
+   "answer": "由 F[e^{jω_{0}t}u(t)] = 1/(j(ω-ω_{0})) + πδ(ω-ω_{0})\n取 ω_{0} = 2 得 F(ω) = 1/(j(ω-2)) + πδ(ω-2)",
+   "box": [
+    72.0,
+    294.0,
+    410.0,
+    384.0
+   ],
+   "anchor": [
+    72.0,
+    308.0
+   ],
+   "anchor_mode": "left_baseline",
+   "align": "left",
+   "max_width": 338.0,
+   "max_height": 90.0,
+   "font_size": 12.0,
+   "line_height": 19.5,
+   "est_lines": 2,
+   "est_total_height": 39.0,
+   "note": "左栏（2）小题下方，下一印刷（3）在 y≈390"
+  },
+  {
+   "page": 18,
+   "q": "(3) g(t)=e^{-3jt}δ(t+2)",
+   "section": "7.5 傅里叶变换的性质",
+   "kind": "solution",
+   "answer": "G(ω) = ∫e^{-3jt}δ(t+2)e^{-jωt}dt = e^{6j}·e^{2jω}\n= e^{j(2ω+6)}",
+   "box": [
+    72.0,
+    400.0,
+    410.0,
+    520.0
+   ],
+   "anchor": [
+    72.0,
+    414.0
+   ],
+   "anchor_mode": "left_baseline",
+   "align": "left",
+   "max_width": 338.0,
+   "max_height": 120.0,
+   "font_size": 12.0,
+   "line_height": 19.5,
+   "est_lines": 2,
+   "est_total_height": 39.0,
+   "note": "左栏最下方空白，可写至 y≈520"
+  },
+  {
+   "page": 18,
+   "q": "(4) f(t)=e^{-2jt}u(t-3)",
+   "section": "7.5 傅里叶变换的性质（右栏）",
+   "kind": "solution",
+   "answer": "f(t) = e^{-2jt}u(t-3)，由位移性质\nF(ω) = e^{-3jω}[1/(j(ω+2)) + πδ(ω+2)]",
+   "box": [
+    431.5,
+    114.0,
+    783.5,
+    232.0
+   ],
+   "anchor": [
+    431.5,
+    128.0
+   ],
+   "anchor_mode": "left_baseline",
+   "align": "left",
+   "max_width": 352.0,
+   "max_height": 118.0,
+   "font_size": 12.0,
+   "line_height": 19.5,
+   "est_lines": 2,
+   "est_total_height": 39.0,
+   "note": "右栏顶部（4）小题下方，下一印刷（5）在 y≈238"
+  },
+  {
+   "page": 18,
+   "q": "(5) f(t)=t²u(t)",
+   "section": "7.5 傅里叶变换的性质（右栏）",
+   "kind": "solution",
+   "answer": "F[u(t)] = 1/(jω) + πδ(ω)\nF[t²u(t)] = j²·(1/(jω)+πδ(ω))'' = 2j/ω³ - πδ''(ω)",
+   "box": [
+    431.5,
+    250.0,
+    783.5,
+    371.0
+   ],
+   "anchor": [
+    431.5,
+    264.0
+   ],
+   "anchor_mode": "left_baseline",
+   "align": "left",
+   "max_width": 352.0,
+   "max_height": 121.0,
+   "font_size": 12.0,
+   "line_height": 19.5,
+   "est_lines": 2,
+   "est_total_height": 39.0,
+   "note": "右栏（5）小题下方，下一印刷（6）在 y≈377"
+  },
+  {
+   "page": 18,
+   "q": "(6) f(t)=t sin 2t",
+   "section": "7.5 傅里叶变换的性质（右栏）",
+   "kind": "solution",
+   "answer": "F[sin2t] = (π/j)[δ(ω-2) - δ(ω+2)]\nF(ω) = j·(π/j)[δ'(ω-2) - δ'(ω+2)]\n= π[δ'(ω-2) - δ'(ω+2)]",
+   "box": [
+    431.5,
+    388.0,
+    783.5,
+    520.0
+   ],
+   "anchor": [
+    431.5,
+    402.0
+   ],
+   "anchor_mode": "left_baseline",
+   "align": "left",
+   "max_width": 352.0,
+   "max_height": 132.0,
+   "font_size": 12.0,
+   "line_height": 19.5,
+   "est_lines": 3,
+   "est_total_height": 58.5,
+   "note": "右栏最下方空白，可写至 y≈520"
+  }
+ ]
+}

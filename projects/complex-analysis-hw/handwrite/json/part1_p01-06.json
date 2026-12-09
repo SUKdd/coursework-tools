@@ -1,0 +1,1187 @@
+{
+  "meta": {
+    "source_pdf": "C:\\Users\\SKDD.I5-14600KF-SKDD\\Desktop\\20026学习‘\\复变函数与积分变换作业 (1).pdf",
+    "part": "part1",
+    "source_pages_1based": [
+      1,
+      6
+    ],
+    "pages_covered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "page_size_pt": [
+      841.92,
+      595.32
+    ],
+    "orientation": "landscape",
+    "coordinate_origin": "页面左上角，x 向右，y 向下，单位 pt（与 PyMuPDF 一致，非 PDF 原生左下角）",
+    "anchor_semantics": "anchor.baseline_y 为第一行文字基线；mode=left 时 x 为行首左边，mode=center 时 x 为整串水平中心（填空横线/选择括号用）",
+    "ink": "#14204A，不透明度 100%",
+    "font_priority": [
+      "STXingkai",
+      "STKaiti",
+      "KaiTi",
+      "FangSong"
+    ],
+    "jitter": "每字符随机旋转 ±2.5°，基线 ±0.6 pt，字距 ±4%",
+    "font_size_rule": "正文 ≈ 答题区行高的 62%；line_pitch = size_pt/0.62",
+    "markup": "^{...} 上标、_{...} 下标；每行已在 text_lines 中拆好，无需再按 \\n 切；减号用 U+2212；共轭写作 z̄（z + U+0304 组合长音符）",
+    "combining_mark_contract": "【渲染端须知】U+0304 组合长音符不可作为独立字形排放。实测：SegoePrint 无此字形（渲染成豆腐块），STXingkai/InkFree 会把它画在 z 的右侧而非正上方。请引擎把 U+0304 识别为“给前一个字形补一条上划线”（在上一字形 bbox 上方约 0.72×size_pt 处画横线，长度≈该字形宽，粗细≈0.06×size_pt，同样带轻微抖动），不参与字距推进。其余四路 JSON 沿用同一写法（part2 亦含 1 处）。",
+    "layout_note": "A4 横版双栏：左栏 x≈72–410，竖分隔线 x≈419.3，右栏 x≈431.5–790；页脚页码 y≈540，书写不得越过 y≈520",
+    "warning": "suggest 已避开印刷题干/题号/边框/横线；重渲染若行高超出，请缩字号而不要下移压字；填空题与选择题为单行，anchor 用 mode=center 落在横线/括号中心",
+    "revision_notes": [
+      "全部 6 页已按原 PDF 高倍裁切核对题干：p2 填空3 指数为 e^{z}（非 e^{z̄}）；p4 第4题条件为 2u+8v=2021（非平方）；p3 第2题分母指数为 (z²−1)³(z²+1)⁵；p6 两题被积函数均为 z̄",
+      "p1 沿用此前已验收的答案与落点；p2 填空1 结果 z=11/5−(2/5)i；p3 右(1) 仅直线 x=−1/2 可导；p3 右(2) 仅直线 y=1/2 可导",
+      "p4 左第3题：n=−3, l=−3, m=1，此时 f(z)=iz³；p4 左第4题由 C−R 推出 v_x=v_y=0 后 u,v 为常数",
+      "p5 选择3 按“C−R 条件”选 C（严格意义还需 u,v 可微，这里按教材口径）；p6 第2题 ∮z̄dz=8πi，第3题 ∫Re z dz=iπ/2"
+    ]
+  },
+  "pages": [
+    {
+      "page": 1,
+      "section": "1.1 复数运算及几何表示（习题 1–5）",
+      "items": [
+        {
+          "no": "1",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  (x+1)+i(y−3)=(1+i)(5+3i)",
+            "=2+8i，故 x+1=2，y−3=8",
+            "得 x=1，y=11，z=1+11i 。"
+          ],
+          "anchor": {
+            "x": 74,
+            "baseline_y": 228,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 74,
+            "y": 214,
+            "w": 330,
+            "h": 90
+          },
+          "avail": {
+            "x": 74,
+            "y": 214,
+            "w": 336,
+            "h": 90
+          },
+          "size_pt": 13.0,
+          "line_pitch": 21.0,
+          "est_lines": 3,
+          "est_total_h": 63.0
+        },
+        {
+          "no": "2",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  (3+4i)(7−i)=21+25i+4=25+25i",
+            "z=(25+25i)/(25i)=(1+i)/i=1−i",
+            "Re z=1，Im z=−1",
+            "z̄=1+i，|z|=√2",
+            "arg z=−π/4，Arg z=−π/4+2kπ"
+          ],
+          "anchor": {
+            "x": 74,
+            "baseline_y": 382,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 74,
+            "y": 372,
+            "w": 330,
+            "h": 148
+          },
+          "avail": {
+            "x": 74,
+            "y": 372,
+            "w": 336,
+            "h": 148
+          },
+          "size_pt": 13.0,
+          "line_pitch": 21.0,
+          "est_lines": 5,
+          "est_total_h": 105.0
+        },
+        {
+          "no": "3",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  (1+i)(1−2i)=1−2i+i+2=3−i",
+            "(1+3i)/(1−i)=(1+3i)(1+i)/2=−1+2i",
+            "原式=(3−i)−(−1+2i)=4−3i"
+          ],
+          "anchor": {
+            "x": 433,
+            "baseline_y": 134,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 433,
+            "y": 126,
+            "w": 310,
+            "h": 86
+          },
+          "avail": {
+            "x": 431,
+            "y": 126,
+            "w": 320,
+            "h": 86
+          },
+          "size_pt": 13.0,
+          "line_pitch": 21.0,
+          "est_lines": 3,
+          "est_total_h": 63.0
+        },
+        {
+          "no": "4",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  z=−√3−i，|z|=2，arg z=−5π/6",
+            "z^{6}=2^{6}e^{−5πi}=64(cos5π−i sin5π)",
+            "=64(−1)=−64"
+          ],
+          "anchor": {
+            "x": 433,
+            "baseline_y": 252,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 433,
+            "y": 246,
+            "w": 310,
+            "h": 99
+          },
+          "avail": {
+            "x": 431,
+            "y": 246,
+            "w": 320,
+            "h": 99
+          },
+          "size_pt": 13.0,
+          "line_pitch": 21.0,
+          "est_lines": 3,
+          "est_total_h": 63.0
+        },
+        {
+          "no": "5",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  z^{3}=−27=27e^{iπ}",
+            "z=3e^{i(π+2kπ)/3}，k=0,1,2",
+            "z_{1}=3/2+(3√3/2)i，z_{2}=−3",
+            "z_{3}=3/2−(3√3/2)i"
+          ],
+          "anchor": {
+            "x": 433,
+            "baseline_y": 378,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 433,
+            "y": 368,
+            "w": 310,
+            "h": 152
+          },
+          "avail": {
+            "x": 431,
+            "y": 368,
+            "w": 320,
+            "h": 152
+          },
+          "size_pt": 13.0,
+          "line_pitch": 21.0,
+          "est_lines": 4,
+          "est_total_h": 84.0
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "section": "左栏 1.3 复变函数；右栏 第1章习题课",
+      "items": [
+        {
+          "no": "1",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  分子=z̄(z−i)+2(z−i)=(z−i)(z̄+2)",
+            "分母=z^{2}+1=(z−i)(z+i)",
+            "原式=(z̄+2)/(z+i)→(2−i)/(2i)=−1/2−i"
+          ],
+          "anchor": {
+            "x": 72,
+            "baseline_y": 174,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 72,
+            "y": 163,
+            "w": 330,
+            "h": 120
+          },
+          "avail": {
+            "x": 72,
+            "y": 163,
+            "w": 338,
+            "h": 120
+          },
+          "size_pt": 13.0,
+          "line_pitch": 21.0,
+          "est_lines": 3,
+          "est_total_h": 63.0
+        },
+        {
+          "no": "2",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  取 z=x（沿实轴）：f=x/|x|→1",
+            "取 z=iy（沿虚轴）：f=0/|y|→0",
+            "两路径极限不同，",
+            "故 lim_{z→0} Re z/|z| 不存在。"
+          ],
+          "anchor": {
+            "x": 72,
+            "baseline_y": 326,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 72,
+            "y": 316,
+            "w": 330,
+            "h": 208
+          },
+          "avail": {
+            "x": 72,
+            "y": 316,
+            "w": 338,
+            "h": 208
+          },
+          "size_pt": 13.0,
+          "line_pitch": 21.0,
+          "est_lines": 4,
+          "est_total_h": 84.0
+        },
+        {
+          "no": "一.1",
+          "kind": "blank",
+          "text_lines": [
+            "11/5−2/5 i"
+          ],
+          "anchor": {
+            "x": 281.3,
+            "baseline_y": 155.5,
+            "mode": "center"
+          },
+          "suggest": {
+            "x": 239.3,
+            "y": 144.5,
+            "w": 84.0,
+            "h": 11.0
+          },
+          "avail": {
+            "x": 239.3,
+            "y": 144.5,
+            "w": 84.0,
+            "h": 11.0
+          },
+          "size_pt": 10.5,
+          "line_pitch": 16.9
+        },
+        {
+          "no": "一.2",
+          "kind": "blank",
+          "text_lines": [
+            "√2"
+          ],
+          "anchor": {
+            "x": 211.6,
+            "baseline_y": 194.0,
+            "mode": "center"
+          },
+          "suggest": {
+            "x": 167.0,
+            "y": 183.0,
+            "w": 89.3,
+            "h": 11.0
+          },
+          "avail": {
+            "x": 167.0,
+            "y": 183.0,
+            "w": 89.3,
+            "h": 11.0
+          },
+          "size_pt": 12.0,
+          "line_pitch": 19.4
+        },
+        {
+          "no": "一.3",
+          "kind": "blank",
+          "text_lines": [
+            "i"
+          ],
+          "anchor": {
+            "x": 244.2,
+            "baseline_y": 235.0,
+            "mode": "center"
+          },
+          "suggest": {
+            "x": 199.6,
+            "y": 224.0,
+            "w": 89.2,
+            "h": 11.0
+          },
+          "avail": {
+            "x": 199.6,
+            "y": 224.0,
+            "w": 89.2,
+            "h": 11.0
+          },
+          "size_pt": 12.0,
+          "line_pitch": 19.4
+        },
+        {
+          "no": "一.4",
+          "kind": "blank",
+          "text_lines": [
+            "−1+2i"
+          ],
+          "anchor": {
+            "x": 278.5,
+            "baseline_y": 264.2,
+            "mode": "center"
+          },
+          "suggest": {
+            "x": 247.0,
+            "y": 253.2,
+            "w": 63.0,
+            "h": 11.0
+          },
+          "avail": {
+            "x": 247.0,
+            "y": 253.2,
+            "w": 63.0,
+            "h": 11.0
+          },
+          "size_pt": 12.5,
+          "line_pitch": 20.2
+        },
+        {
+          "no": "二.1",
+          "kind": "paren",
+          "text_lines": [
+            "A"
+          ],
+          "anchor": {
+            "x": 656.4,
+            "baseline_y": 320.0,
+            "mode": "center"
+          },
+          "suggest": {
+            "x": 643.3,
+            "y": 311.9,
+            "w": 26.2,
+            "h": 10.6
+          },
+          "avail": {
+            "x": 643.3,
+            "y": 311.9,
+            "w": 26.2,
+            "h": 10.6
+          },
+          "size_pt": 10.0,
+          "line_pitch": 16.1
+        },
+        {
+          "no": "二.2",
+          "kind": "paren",
+          "text_lines": [
+            "A"
+          ],
+          "anchor": {
+            "x": 727.5,
+            "baseline_y": 374.0,
+            "mode": "center"
+          },
+          "suggest": {
+            "x": 711.8,
+            "y": 363.8,
+            "w": 31.4,
+            "h": 11.6
+          },
+          "avail": {
+            "x": 711.8,
+            "y": 363.8,
+            "w": 31.4,
+            "h": 11.6
+          },
+          "size_pt": 10.5,
+          "line_pitch": 16.9
+        },
+        {
+          "no": "二.3",
+          "kind": "paren",
+          "text_lines": [
+            "D"
+          ],
+          "anchor": {
+            "x": 609.9,
+            "baseline_y": 453.0,
+            "mode": "center"
+          },
+          "suggest": {
+            "x": 594.1,
+            "y": 444.5,
+            "w": 31.6,
+            "h": 10.6
+          },
+          "avail": {
+            "x": 594.1,
+            "y": 444.5,
+            "w": 31.6,
+            "h": 10.6
+          },
+          "size_pt": 10.0,
+          "line_pitch": 16.1
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "section": "左栏 2.1 解析函数的概念；右栏 2.2 函数解析的充要条件",
+      "items": [
+        {
+          "no": "1",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  u=2x，v=y",
+            "u_{x}=2，u_{y}=0；v_{x}=0，v_{y}=1",
+            "C−R 需 u_{x}=v_{y}，即 2=1，矛盾",
+            "故 f(z) 处处不可导，处处不解析。"
+          ],
+          "anchor": {
+            "x": 72,
+            "baseline_y": 192,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 72,
+            "y": 182,
+            "w": 330,
+            "h": 163
+          },
+          "avail": {
+            "x": 72,
+            "y": 182,
+            "w": 338,
+            "h": 163
+          },
+          "size_pt": 13.5,
+          "line_pitch": 21.8,
+          "est_lines": 4,
+          "est_total_h": 87.2
+        },
+        {
+          "no": "2",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  奇点：z=0 为 sin(1/z) 的本性奇点",
+            "z=±1：分母 (z^{2}−1)^{3} 的 3 阶极点",
+            "z=±i：分母 (z^{2}+1)^{5} 的 5 阶极点",
+            "（这些点处 sin(1/z)≠0，阶数不降）"
+          ],
+          "anchor": {
+            "x": 72,
+            "baseline_y": 408,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 72,
+            "y": 398,
+            "w": 330,
+            "h": 122
+          },
+          "avail": {
+            "x": 72,
+            "y": 398,
+            "w": 338,
+            "h": 122
+          },
+          "size_pt": 13.5,
+          "line_pitch": 21.8,
+          "est_lines": 4,
+          "est_total_h": 87.2
+        },
+        {
+          "no": "1(1)",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  u=x^{2}，v=−y",
+            "u_{x}=2x，u_{y}=0；v_{x}=0，v_{y}=−1",
+            "C−R：2x=−1 ⇒ x=−1/2",
+            "仅在直线 x=−1/2 上可导，处处不解析。"
+          ],
+          "anchor": {
+            "x": 437,
+            "baseline_y": 190,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 437,
+            "y": 180,
+            "w": 310,
+            "h": 110
+          },
+          "avail": {
+            "x": 431,
+            "y": 180,
+            "w": 320,
+            "h": 110
+          },
+          "size_pt": 13.0,
+          "line_pitch": 21.0,
+          "est_lines": 4,
+          "est_total_h": 84.0
+        },
+        {
+          "no": "1(2)",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  u=x^{2}−y^{2}−x，v=2xy−y^{2}",
+            "u_{x}=2x−1，u_{y}=−2y",
+            "v_{x}=2y，v_{y}=2x−2y",
+            "C−R：2x−1=2x−2y ⇒ y=1/2",
+            "仅在直线 y=1/2 上可导，处处不解析。"
+          ],
+          "anchor": {
+            "x": 437,
+            "baseline_y": 332,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 437,
+            "y": 322,
+            "w": 310,
+            "h": 196
+          },
+          "avail": {
+            "x": 431,
+            "y": 322,
+            "w": 320,
+            "h": 196
+          },
+          "size_pt": 13.0,
+          "line_pitch": 21.0,
+          "est_lines": 5,
+          "est_total_h": 105.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "section": "左栏 2.2 习题（续）；右栏 2.4 初等函数",
+      "items": [
+        {
+          "no": "2.2-2",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  u=e^{−y}sin x，v=−e^{−y}cos x",
+            "u_{x}=e^{−y}cos x=v_{y}",
+            "u_{y}=−e^{−y}sin x=−v_{x}",
+            "偏导连续且满足 C−R，故在复平面解析。",
+            "（又 f(z)=−ie^{iz}）"
+          ],
+          "anchor": {
+            "x": 72,
+            "baseline_y": 126,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 72,
+            "y": 116,
+            "w": 330,
+            "h": 117
+          },
+          "avail": {
+            "x": 72,
+            "y": 116,
+            "w": 338,
+            "h": 117
+          },
+          "size_pt": 12.5,
+          "line_pitch": 20.2,
+          "est_lines": 5,
+          "est_total_h": 101.0
+        },
+        {
+          "no": "2.2-3",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  u=my^{3}+nx^{2}y，v=x^{3}+lxy^{2}",
+            "u_{x}=2nxy=v_{y}=2lxy ⇒ n=l",
+            "u_{y}=3my^{2}+nx^{2}=−v_{x}=−3x^{2}−ly^{2}",
+            "⇒ n=−3，l=−3，3m=−l，故 m=1",
+            "此时 f(z)=iz^{3}，在复平面解析。"
+          ],
+          "anchor": {
+            "x": 72,
+            "baseline_y": 286,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 72,
+            "y": 278,
+            "w": 330,
+            "h": 110
+          },
+          "avail": {
+            "x": 72,
+            "y": 278,
+            "w": 338,
+            "h": 110
+          },
+          "size_pt": 12.5,
+          "line_pitch": 20.2,
+          "est_lines": 5,
+          "est_total_h": 101.0
+        },
+        {
+          "no": "2.2-4",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  2u+8v=2021 ⇒ u_{x}=−4v_{x}，u_{y}=−4v_{y}",
+            "又 C−R：u_{x}=v_{y}，u_{y}=−v_{x}",
+            "⇒ v_{y}=−4v_{x}，v_{x}=4v_{y} ⇒ v_{x}=v_{y}=0",
+            "⇒ u_{x}=u_{y}=0，u,v 为常数，f(z) 为常数。"
+          ],
+          "anchor": {
+            "x": 72,
+            "baseline_y": 442,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 72,
+            "y": 436,
+            "w": 330,
+            "h": 82
+          },
+          "avail": {
+            "x": 72,
+            "y": 436,
+            "w": 338,
+            "h": 82
+          },
+          "size_pt": 11.5,
+          "line_pitch": 18.5,
+          "est_lines": 4,
+          "est_total_h": 74.0
+        },
+        {
+          "no": "2.4-1",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  e^{1−3πi/2}=e·e^{−3πi/2}",
+            "=e[cos(−3π/2)+i sin(−3π/2)]",
+            "cos(−3π/2)=0，sin(−3π/2)=1",
+            "故原式=e·i=ei"
+          ],
+          "anchor": {
+            "x": 437,
+            "baseline_y": 163,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 437,
+            "y": 155,
+            "w": 152,
+            "h": 108
+          },
+          "avail": {
+            "x": 431,
+            "y": 155,
+            "w": 160,
+            "h": 108
+          },
+          "size_pt": 10.5,
+          "line_pitch": 16.9,
+          "est_lines": 4,
+          "est_total_h": 67.6
+        },
+        {
+          "no": "2.4-2",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  −1−i=√2e^{−3πi/4}",
+            "ln(−1−i)=ln√2−3πi/4",
+            "=(1/2)ln2−(3π/4)i"
+          ],
+          "anchor": {
+            "x": 600,
+            "baseline_y": 163,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 600,
+            "y": 155,
+            "w": 148,
+            "h": 108
+          },
+          "avail": {
+            "x": 596,
+            "y": 155,
+            "w": 155,
+            "h": 108
+          },
+          "size_pt": 10.5,
+          "line_pitch": 16.9,
+          "est_lines": 3,
+          "est_total_h": 50.7
+        },
+        {
+          "no": "2.4-3",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  −1+i√3=2e^{2πi/3}",
+            "Ln=ln2+i(2π/3+2kπ)",
+            "k=0,±1,±2,…"
+          ],
+          "anchor": {
+            "x": 437,
+            "baseline_y": 318,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 437,
+            "y": 306,
+            "w": 152,
+            "h": 160
+          },
+          "avail": {
+            "x": 431,
+            "y": 306,
+            "w": 160,
+            "h": 160
+          },
+          "size_pt": 11.5,
+          "line_pitch": 18.5,
+          "est_lines": 3,
+          "est_total_h": 55.5
+        },
+        {
+          "no": "2.4-4",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  sin(iln2)=i sinh(ln2)",
+            "=i(2−1/2)/2=(3/4)i"
+          ],
+          "anchor": {
+            "x": 600,
+            "baseline_y": 318,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 600,
+            "y": 306,
+            "w": 148,
+            "h": 160
+          },
+          "avail": {
+            "x": 596,
+            "y": 306,
+            "w": 155,
+            "h": 160
+          },
+          "size_pt": 11.0,
+          "line_pitch": 17.7,
+          "est_lines": 2,
+          "est_total_h": 35.4
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "section": "左栏 第2章习题课；右栏 三、解答题",
+      "items": [
+        {
+          "no": "一.1",
+          "kind": "blank",
+          "text_lines": [
+            "2"
+          ],
+          "anchor": {
+            "x": 281.3,
+            "baseline_y": 155.5,
+            "mode": "center"
+          },
+          "suggest": {
+            "x": 239.3,
+            "y": 144.5,
+            "w": 84.0,
+            "h": 11.0
+          },
+          "avail": {
+            "x": 239.3,
+            "y": 144.5,
+            "w": 84.0,
+            "h": 11.0
+          },
+          "size_pt": 13.0,
+          "line_pitch": 21.0
+        },
+        {
+          "no": "一.2",
+          "kind": "blank",
+          "text_lines": [
+            "−2πi/3"
+          ],
+          "anchor": {
+            "x": 211.6,
+            "baseline_y": 194.0,
+            "mode": "center"
+          },
+          "suggest": {
+            "x": 167.0,
+            "y": 183.0,
+            "w": 89.3,
+            "h": 11.0
+          },
+          "avail": {
+            "x": 167.0,
+            "y": 183.0,
+            "w": 89.3,
+            "h": 11.0
+          },
+          "size_pt": 12.5,
+          "line_pitch": 20.2
+        },
+        {
+          "no": "一.3",
+          "kind": "blank",
+          "text_lines": [
+            "ln2+i(2π/3+2kπ)"
+          ],
+          "anchor": {
+            "x": 244.2,
+            "baseline_y": 235.0,
+            "mode": "center"
+          },
+          "suggest": {
+            "x": 199.6,
+            "y": 224.0,
+            "w": 89.2,
+            "h": 11.0
+          },
+          "avail": {
+            "x": 199.6,
+            "y": 224.0,
+            "w": 89.2,
+            "h": 11.0
+          },
+          "size_pt": 9.0,
+          "line_pitch": 14.5
+        },
+        {
+          "no": "一.4",
+          "kind": "blank",
+          "text_lines": [
+            "−2"
+          ],
+          "anchor": {
+            "x": 278.5,
+            "baseline_y": 264.2,
+            "mode": "center"
+          },
+          "suggest": {
+            "x": 247.0,
+            "y": 253.2,
+            "w": 63.0,
+            "h": 11.0
+          },
+          "avail": {
+            "x": 247.0,
+            "y": 253.2,
+            "w": 63.0,
+            "h": 11.0
+          },
+          "size_pt": 12.5,
+          "line_pitch": 20.2
+        },
+        {
+          "no": "二.1",
+          "kind": "paren",
+          "text_lines": [
+            "B"
+          ],
+          "anchor": {
+            "x": 238.0,
+            "baseline_y": 312.0,
+            "mode": "center"
+          },
+          "suggest": {
+            "x": 224.9,
+            "y": 303.6,
+            "w": 26.1,
+            "h": 10.6
+          },
+          "avail": {
+            "x": 224.9,
+            "y": 303.6,
+            "w": 26.1,
+            "h": 10.6
+          },
+          "size_pt": 10.5,
+          "line_pitch": 16.9
+        },
+        {
+          "no": "二.2",
+          "kind": "paren",
+          "text_lines": [
+            "A"
+          ],
+          "anchor": {
+            "x": 290.9,
+            "baseline_y": 358.5,
+            "mode": "center"
+          },
+          "suggest": {
+            "x": 277.8,
+            "y": 350.0,
+            "w": 26.2,
+            "h": 10.5
+          },
+          "avail": {
+            "x": 277.8,
+            "y": 350.0,
+            "w": 26.2,
+            "h": 10.5
+          },
+          "size_pt": 10.5,
+          "line_pitch": 16.9
+        },
+        {
+          "no": "二.3",
+          "kind": "paren",
+          "text_lines": [
+            "C"
+          ],
+          "anchor": {
+            "x": 335.4,
+            "baseline_y": 404.0,
+            "mode": "center"
+          },
+          "suggest": {
+            "x": 322.3,
+            "y": 395.7,
+            "w": 26.2,
+            "h": 10.5
+          },
+          "avail": {
+            "x": 322.3,
+            "y": 395.7,
+            "w": 26.2,
+            "h": 10.5
+          },
+          "size_pt": 10.5,
+          "line_pitch": 16.9
+        },
+        {
+          "no": "三.1",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  u=x^{2}−y^{2}−y，v=(2y+1)x=2xy+x",
+            "u_{x}=2x=v_{y}，u_{y}=−2y−1=−v_{x}",
+            "C−R 处处成立，故处处可导、处处解析。",
+            "f′(z)=u_{x}+iv_{x}=2x+i(2y+1)=2z+i"
+          ],
+          "anchor": {
+            "x": 437,
+            "baseline_y": 168,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 437,
+            "y": 160,
+            "w": 310,
+            "h": 124
+          },
+          "avail": {
+            "x": 431,
+            "y": 160,
+            "w": 320,
+            "h": 124
+          },
+          "size_pt": 12.5,
+          "line_pitch": 20.2,
+          "est_lines": 4,
+          "est_total_h": 80.8
+        },
+        {
+          "no": "三.2",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  v=u^{2} ⇒ v_{x}=2uu_{x}，v_{y}=2uu_{y}",
+            "C−R：u_{x}=v_{y}，u_{y}=−v_{x}",
+            "⇒ u_{x}=2uu_{y}，u_{y}=−2uu_{x}",
+            "⇒ u_{x}=−4u^{2}u_{x}，故 u_{x}=0，u_{y}=0",
+            "u,v 为常数，故 f(z) 在 D 内为常数。"
+          ],
+          "anchor": {
+            "x": 437,
+            "baseline_y": 340,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 437,
+            "y": 330,
+            "w": 310,
+            "h": 168
+          },
+          "avail": {
+            "x": 431,
+            "y": 330,
+            "w": 320,
+            "h": 168
+          },
+          "size_pt": 12.5,
+          "line_pitch": 20.2,
+          "est_lines": 5,
+          "est_total_h": 101.0
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "section": "第3章 复变函数积分 3.1 概念（左栏 1(1)(2)；右栏 2、3）",
+      "items": [
+        {
+          "no": "1(1)",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  C：z=1+(i−1)t，0≤t≤1",
+            "dz=(i−1)dt，z̄=1−(1+i)t",
+            "∫_{C}z̄dz=∫_{0}^{1}[1−(1+i)t](i−1)dt",
+            "=(i−1)(1−i)/2=i"
+          ],
+          "anchor": {
+            "x": 72,
+            "baseline_y": 232,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 72,
+            "y": 222,
+            "w": 330,
+            "h": 104
+          },
+          "avail": {
+            "x": 72,
+            "y": 222,
+            "w": 338,
+            "h": 104
+          },
+          "size_pt": 13.0,
+          "line_pitch": 21.0,
+          "est_lines": 4,
+          "est_total_h": 84.0
+        },
+        {
+          "no": "1(2)",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  1→0：z=1−t，∫=−∫_{0}^{1}(1−t)dt=−1/2",
+            "0→i：z=it，z̄=−it，dz=idt",
+            "∫_{0}^{1}(−it)(i)dt=∫_{0}^{1}t dt=1/2",
+            "故 ∫_{C}z̄dz=−1/2+1/2=0"
+          ],
+          "anchor": {
+            "x": 72,
+            "baseline_y": 336,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 72,
+            "y": 328,
+            "w": 330,
+            "h": 188
+          },
+          "avail": {
+            "x": 72,
+            "y": 328,
+            "w": 338,
+            "h": 188
+          },
+          "size_pt": 13.0,
+          "line_pitch": 21.0,
+          "est_lines": 4,
+          "est_total_h": 84.0
+        },
+        {
+          "no": "2",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  |z|=2：z=2e^{iθ}，z̄=2e^{−iθ}",
+            "dz=2ie^{iθ}dθ，z̄dz=4idθ",
+            "∮z̄dz=∫_{0}^{2π}4idθ=8πi"
+          ],
+          "anchor": {
+            "x": 437,
+            "baseline_y": 142,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 437,
+            "y": 132,
+            "w": 310,
+            "h": 120
+          },
+          "avail": {
+            "x": 431,
+            "y": 132,
+            "w": 320,
+            "h": 120
+          },
+          "size_pt": 13.0,
+          "line_pitch": 21.0,
+          "est_lines": 3,
+          "est_total_h": 63.0
+        },
+        {
+          "no": "3",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  z=e^{iθ}，Re z=cosθ",
+            "dz=(icosθ−sinθ)dθ",
+            "∫_{C}Re z dz=∫_{0}^{π}cosθ(icosθ−sinθ)dθ",
+            "=i∫_{0}^{π}cos^{2}θdθ−∫_{0}^{π}sinθcosθdθ",
+            "=iπ/2−0=iπ/2"
+          ],
+          "anchor": {
+            "x": 437,
+            "baseline_y": 305,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 437,
+            "y": 294,
+            "w": 310,
+            "h": 224
+          },
+          "avail": {
+            "x": 431,
+            "y": 294,
+            "w": 320,
+            "h": 224
+          },
+          "size_pt": 13.0,
+          "line_pitch": 21.0,
+          "est_lines": 5,
+          "est_total_h": 105.0
+        }
+      ]
+    }
+  ]
+}

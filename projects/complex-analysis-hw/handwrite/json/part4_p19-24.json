@@ -1,0 +1,1366 @@
+{
+  "source_pdf": "C:\\Users\\SKDD.I5-14600KF-SKDD\\Desktop\\20026学习‘\\复变函数与积分变换作业 (1).pdf",
+  "part": "part4",
+  "page_range": [
+    19,
+    24
+  ],
+  "page_count": 6,
+  "page_size": [
+    841.92,
+    595.32
+  ],
+  "orientation": "landscape",
+  "coordinate_system": {
+    "origin": "top-left",
+    "x_axis": "right",
+    "y_axis": "down",
+    "unit": "pt",
+    "note": "与 PyMuPDF/fitz 页面坐标一致：y 从页面顶部向下增大；不是 PDF 原生的左下角原点"
+  },
+  "anchor_semantics": "anchor 为第一行文字的基线起点（首字左端 + 基线）；anchor_mode=left_baseline 时从该 x 向右排；align=right 的行内填空已按字体实测宽度反推起点，若引擎字宽不同，请改用 x_end 右对齐",
+  "style": {
+    "ink": "#14204A",
+    "opacity": 1.0,
+    "font_priority": [
+      "STXingkai",
+      "STKaiti",
+      "KaiTi",
+      "FangSong"
+    ],
+    "body_size_rule": "约答题区行高的 62%",
+    "jitter": {
+      "rotate_deg": 2.5,
+      "baseline_pt": 0.6,
+      "tracking_pct": 4
+    },
+    "padding_pt": 3
+  },
+  "markup": {
+    "sup": "^{...}",
+    "sub": "_{...}",
+    "note": "^{} 上标、_{} 下标（可嵌套）；answer 里的 \\n 是人工断行，宽度不够时请在 max_width 内自动折行；每行已写成独立片段"
+  },
+  "layout": {
+    "columns": {
+      "left": [
+        72,
+        410
+      ],
+      "seam": 421,
+      "right": [
+        431.5,
+        790
+      ]
+    },
+    "footer_page_no_y": [
+      535,
+      545
+    ],
+    "max_write_y": 520,
+    "note": "A4 横向双栏；书写不得越过 y≈520（页脚页码在 y≈540）"
+  },
+  "warnings": [
+    "所有 box 已避开印刷题干、题号、公式与边框，不需要再避让",
+    "若换行总高超过 max_height，请缩小字号，绝对不要把首行基线下移压印刷内容",
+    "第 20 页填空/选择题为行内落笔：anchor 的 y 与印刷行基线同高，box 高度仅 18pt，不适用纵向留白"
+  ],
+  "revision_notes": [
+    "第 22 页第 6 题按定稿参考：δ(t)cos2t=δ(t)，F(s)=1-2/(s²+4)",
+    "第 23 页 1(1)–1(6) 与积分题 2 逐条采用定稿参考答案",
+    "第 23 页 1(6) 原卷积分变量印成 t，按哑变量 τ 处理",
+    "第 23 页 1(3) 按 δ(t-2)e^(3t) 解"
+  ],
+  "items": [
+    {
+      "page": 19,
+      "q": "2(1)",
+      "section": "7.6 卷积（承接上页傅氏变换性质习题）",
+      "kind": "solution",
+      "answer": "解：由频域微分性质 F[tf(t)]=iF′(ω)，\n且 F[f′(t)]=iωF(ω)。因 g(t)=(t-1)f′(t)\nF[tf′]=i·d/dω[iωF(ω)]=-F(ω)-ωF′(ω)\n故 G(ω)=-F-ωF′-iωF=-(1+iω)F(ω)-ωF′(ω)",
+      "question_text": "g(t)=(t-1)f′(t)，f(t) 的傅氏变换为 F(ω)",
+      "box": [
+        87,
+        142.68,
+        420.0,
+        232.48
+      ],
+      "anchor": [
+        90,
+        155
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "left",
+      "preferred_align": "left",
+      "x_end": null,
+      "max_width": 327.0,
+      "max_height": 86.8,
+      "font_size": 10.54,
+      "line_height": 17,
+      "est_lines": 4,
+      "est_total_height": 68,
+      "fits": true,
+      "note": ""
+    },
+    {
+      "page": 19,
+      "q": "2(2)",
+      "section": "7.6 卷积（承接上页傅氏变换性质习题）",
+      "kind": "solution",
+      "answer": "解：先由时移性质 F[f(t-1)]=e^{-iω}F(ω)，\n再由频域微分：G(ω)=i·d/dω[e^{-iω}F(ω)]\n=i[-ie^{-iω}F+e^{-iω}F′]=e^{-iω}[F+iF′]\n即 G(ω)=e^{-iω}[F(ω)+iF′(ω)]",
+      "question_text": "g(t)=tf(t-1)，f(t) 的傅氏变换为 F(ω)",
+      "box": [
+        87,
+        252.46,
+        420.0,
+        340.46
+      ],
+      "anchor": [
+        90,
+        266
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "left",
+      "preferred_align": "left",
+      "x_end": null,
+      "max_width": 327.0,
+      "max_height": 85.0,
+      "font_size": 10.54,
+      "line_height": 17,
+      "est_lines": 4,
+      "est_total_height": 68,
+      "fits": true,
+      "note": ""
+    },
+    {
+      "page": 19,
+      "q": "3",
+      "section": "7.6 卷积（承接上页傅氏变换性质习题）",
+      "kind": "solution",
+      "answer": "证明：sin2t=(e^{i2t}-e^{-i2t})/(2i)\n由频移性质 F[f(t)e^{i2t}]=F(ω-2)，\n        F[f(t)e^{-i2t}]=F(ω+2)\n再由线性性：F[f(t)sin2t]=(1/2i)[F(ω-2)-F(ω+2)]\n证毕。",
+      "question_text": "证明 f(t)sin2t 的傅氏变换为 (1/2i)[F(ω-2)-F(ω+2)]",
+      "box": [
+        87,
+        402.46,
+        420.0,
+        524.0
+      ],
+      "anchor": [
+        90,
+        416
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "left",
+      "preferred_align": "left",
+      "x_end": null,
+      "max_width": 327.0,
+      "max_height": 118.54,
+      "font_size": 10.54,
+      "line_height": 17,
+      "est_lines": 5,
+      "est_total_height": 85,
+      "fits": true,
+      "note": ""
+    },
+    {
+      "page": 19,
+      "q": "7.6 卷积题",
+      "section": "7.6 卷积（承接上页傅氏变换性质习题）",
+      "kind": "solution",
+      "answer": "解：f_{1}(t)=u(t)，f_{2}(t)=e^{-2t}u(t)\nf_{1}*f_{2}=∫_{0}^{t}e^{-2(t-τ)}dτ\n=e^{-2t}·(e^{2t}-1)/2=1/2(1-e^{-2t})\n即 f_{1}*f_{2}=1/2(1-e^{-2t})u(t)",
+      "question_text": "f₁(t)=u(t)-u(t-1)，f₂(t)=e^{-2t}u(t)，求 f₁*f₂",
+      "box": [
+        432,
+        164.46,
+        768,
+        524.0
+      ],
+      "anchor": [
+        435,
+        178
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "left",
+      "preferred_align": "left",
+      "x_end": null,
+      "max_width": 330,
+      "max_height": 356.54,
+      "font_size": 10.54,
+      "line_height": 17,
+      "est_lines": 4,
+      "est_total_height": 68,
+      "fits": true,
+      "note": ""
+    },
+    {
+      "page": 20,
+      "q": "一、1",
+      "section": "第7章 习题课（填空/选择/解答 1(1)(2)）",
+      "kind": "solution",
+      "answer": "2πδ(ω)",
+      "question_text": "∫_{-∞}^{+∞} e^{-iωt} dt",
+      "box": [
+        180.89,
+        141.58,
+        233.6,
+        162.58
+      ],
+      "anchor": [
+        183.89,
+        155
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "right",
+      "preferred_align": "right",
+      "x_end": 227.6,
+      "max_width": 46.71,
+      "max_height": 18.0,
+      "font_size": 9.92,
+      "line_height": 16,
+      "est_lines": 1,
+      "est_total_height": 16.0,
+      "fits": true,
+      "note": "右对齐到横线右端；行内填空，基线与印刷行同高，不按纵向留白校验"
+    },
+    {
+      "page": 20,
+      "q": "一、2",
+      "section": "第7章 习题课（填空/选择/解答 1(1)(2)）",
+      "kind": "solution",
+      "answer": "2πδ(ω+ω_{0})",
+      "question_text": "f(t)=e^{iω_{0}t} 的傅氏变换 F(ω)",
+      "box": [
+        253.44,
+        172.58,
+        325.3,
+        193.58
+      ],
+      "anchor": [
+        256.44,
+        186
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "right",
+      "preferred_align": "right",
+      "x_end": 319.3,
+      "max_width": 65.86,
+      "max_height": 18.0,
+      "font_size": 9.92,
+      "line_height": 16,
+      "est_lines": 1,
+      "est_total_height": 16.0,
+      "fits": true,
+      "note": "右对齐到横线右端；行内填空，基线与印刷行同高，不按纵向留白校验"
+    },
+    {
+      "page": 20,
+      "q": "一、3",
+      "section": "第7章 习题课（填空/选择/解答 1(1)(2)）",
+      "kind": "solution",
+      "answer": "e^{-iωt_{0}}/[iω]+πδ(ω)",
+      "question_text": "f(t)=u(t-t_{0}) 的傅氏变换 F(ω)",
+      "box": [
+        274.82,
+        203.08,
+        367.6,
+        224.08
+      ],
+      "anchor": [
+        277.82,
+        216.5
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "right",
+      "preferred_align": "right",
+      "x_end": 361.6,
+      "max_width": 86.78,
+      "max_height": 18.0,
+      "font_size": 9.92,
+      "line_height": 16,
+      "est_lines": 1,
+      "est_total_height": 16.0,
+      "fits": true,
+      "note": "右对齐到横线右端；行内填空，基线与印刷行同高，不按纵向留白校验"
+    },
+    {
+      "page": 20,
+      "q": "一、4",
+      "section": "第7章 习题课（填空/选择/解答 1(1)(2)）",
+      "kind": "solution",
+      "answer": "e^{it}",
+      "question_text": "F(ω)=2πδ(ω-1) 的傅氏逆变换 f(t)",
+      "box": [
+        337.55,
+        234.58,
+        355.3,
+        255.58
+      ],
+      "anchor": [
+        340.55,
+        248
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "right",
+      "preferred_align": "right",
+      "x_end": 349.3,
+      "max_width": 11.75,
+      "max_height": 18.0,
+      "font_size": 9.92,
+      "line_height": 16,
+      "est_lines": 1,
+      "est_total_height": 16.0,
+      "fits": true,
+      "note": "右对齐到横线右端；行内填空，基线与印刷行同高，不按纵向留白校验"
+    },
+    {
+      "page": 20,
+      "q": "一、5",
+      "section": "第7章 习题课（填空/选择/解答 1(1)(2)）",
+      "kind": "solution",
+      "answer": "δ(t-3)+δ(t+3)",
+      "question_text": "F(ω)=2cos3ω 的傅氏逆变换 f(t)",
+      "box": [
+        287.78,
+        265.58,
+        366.2,
+        286.58
+      ],
+      "anchor": [
+        290.78,
+        279
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "right",
+      "preferred_align": "right",
+      "x_end": 360.2,
+      "max_width": 72.42,
+      "max_height": 18.0,
+      "font_size": 9.92,
+      "line_height": 16,
+      "est_lines": 1,
+      "est_total_height": 16.0,
+      "fits": true,
+      "note": "右对齐到横线右端；行内填空，基线与印刷行同高，不按纵向留白校验"
+    },
+    {
+      "page": 20,
+      "q": "二、1",
+      "section": "第7章 习题课（填空/选择/解答 1(1)(2)）",
+      "kind": "solution",
+      "answer": "C",
+      "question_text": "f(t)=te^{iω_{0}t} 的傅氏变换 F(ω)",
+      "box": [
+        260,
+        312.5,
+        296,
+        337.61
+      ],
+      "anchor": [
+        263,
+        326
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "left",
+      "preferred_align": "left",
+      "x_end": null,
+      "max_width": 30,
+      "max_height": 22.11,
+      "font_size": 10.5,
+      "line_height": 11,
+      "est_lines": 1,
+      "est_total_height": 11,
+      "fits": true,
+      "note": "括号内填字母；右侧小字依据 F[tf]=iF′"
+    },
+    {
+      "page": 20,
+      "q": "二、1 依据",
+      "section": "第7章 习题课（填空/选择/解答 1(1)(2)）",
+      "kind": "solution",
+      "answer": "F[tf]=iF′",
+      "question_text": "",
+      "box": [
+        294,
+        314.4,
+        392,
+        337.52
+      ],
+      "anchor": [
+        297,
+        326
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "left",
+      "preferred_align": "left",
+      "x_end": null,
+      "max_width": 92,
+      "max_height": 20.12,
+      "font_size": 8.6,
+      "line_height": 9,
+      "est_lines": 1,
+      "est_total_height": 9,
+      "fits": true,
+      "note": "小字依据"
+    },
+    {
+      "page": 20,
+      "q": "二、2",
+      "section": "第7章 习题课（填空/选择/解答 1(1)(2)）",
+      "kind": "solution",
+      "answer": "B",
+      "question_text": "f(t)=e^{iω_{0}t}δ′(t) 的傅氏变换 F(ω)",
+      "box": [
+        290.5,
+        406.9,
+        326.5,
+        434.15
+      ],
+      "anchor": [
+        293.5,
+        420.4
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "left",
+      "preferred_align": "left",
+      "x_end": null,
+      "max_width": 30,
+      "max_height": 24.25,
+      "font_size": 10.5,
+      "line_height": 11,
+      "est_lines": 1,
+      "est_total_height": 11,
+      "fits": true,
+      "note": "括号内填字母；右侧小字依据 δ′(t) 积分"
+    },
+    {
+      "page": 20,
+      "q": "二、2 依据",
+      "section": "第7章 习题课（填空/选择/解答 1(1)(2)）",
+      "kind": "solution",
+      "answer": "δ′(t)积分",
+      "question_text": "",
+      "box": [
+        325,
+        408.8,
+        420.0,
+        524.0
+      ],
+      "anchor": [
+        328,
+        420.4
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "left",
+      "preferred_align": "left",
+      "x_end": null,
+      "max_width": 89.0,
+      "max_height": 112.2,
+      "font_size": 8.6,
+      "line_height": 9,
+      "est_lines": 1,
+      "est_total_height": 9,
+      "fits": true,
+      "note": "小字依据"
+    },
+    {
+      "page": 20,
+      "q": "二、3",
+      "section": "第7章 习题课（填空/选择/解答 1(1)(2)）",
+      "kind": "solution",
+      "answer": "A",
+      "question_text": "f(t)=(t-1)(u(t)-1) 的傅氏变换 F(ω)",
+      "box": [
+        674,
+        94.0,
+        710,
+        123.24
+      ],
+      "anchor": [
+        677,
+        107.5
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "left",
+      "preferred_align": "left",
+      "x_end": null,
+      "max_width": 30,
+      "max_height": 26.24,
+      "font_size": 10.5,
+      "line_height": 11,
+      "est_lines": 1,
+      "est_total_height": 11,
+      "fits": true,
+      "note": "括号内填字母；右侧小字依据 时移+微分"
+    },
+    {
+      "page": 20,
+      "q": "二、3 依据",
+      "section": "第7章 习题课（填空/选择/解答 1(1)(2)）",
+      "kind": "solution",
+      "answer": "时移+微分",
+      "question_text": "",
+      "box": [
+        709,
+        95.9,
+        790.0,
+        172.3
+      ],
+      "anchor": [
+        712,
+        107.5
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "left",
+      "preferred_align": "left",
+      "x_end": null,
+      "max_width": 75.0,
+      "max_height": 73.4,
+      "font_size": 8.6,
+      "line_height": 9,
+      "est_lines": 1,
+      "est_total_height": 9,
+      "fits": true,
+      "note": "小字依据"
+    },
+    {
+      "page": 20,
+      "q": "二、4",
+      "section": "第7章 习题课（填空/选择/解答 1(1)(2)）",
+      "kind": "solution",
+      "answer": "A",
+      "question_text": "f(t)sin2t 的傅氏变换（设 F[f]=F(ω)）",
+      "box": [
+        733,
+        219.0,
+        769,
+        244.55
+      ],
+      "anchor": [
+        736,
+        232.5
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "left",
+      "preferred_align": "left",
+      "x_end": null,
+      "max_width": 30,
+      "max_height": 22.55,
+      "font_size": 10.5,
+      "line_height": 11,
+      "est_lines": 1,
+      "est_total_height": 11,
+      "fits": true,
+      "note": "括号内填字母"
+    },
+    {
+      "page": 20,
+      "q": "三、1(1)",
+      "section": "第7章 习题课（填空/选择/解答 1(1)(2)）",
+      "kind": "solution",
+      "answer": "解：f(t)=e^{-2it}u(t+1)\nF(ω)=∫_{-1}^{+∞}e^{-i(ω+2)t}dt\n=1/[i(ω+2)]·e^{i(ω+2)}+πδ(ω+2)",
+      "question_text": "f(t)=e^{-2it}u(t+1)，求 F(ω)",
+      "box": [
+        432,
+        361.77,
+        768,
+        419.73
+      ],
+      "anchor": [
+        435,
+        375
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "left",
+      "preferred_align": "left",
+      "x_end": null,
+      "max_width": 330,
+      "max_height": 54.96,
+      "font_size": 10.23,
+      "line_height": 16.5,
+      "est_lines": 3,
+      "est_total_height": 49.5,
+      "fits": true,
+      "note": ""
+    },
+    {
+      "page": 20,
+      "q": "三、1(2)",
+      "section": "第7章 习题课（填空/选择/解答 1(1)(2)）",
+      "kind": "solution",
+      "answer": "解：sin2t=(e^{i2t}-e^{-i2t})/(2i)\nf(t)=(e^{-it}-e^{-5it})/(2i)\nF(ω)=(1/2i)[2πδ(ω+1)-2πδ(ω+5)]\n=(π/i)[δ(ω+1)-δ(ω+5)]",
+      "question_text": "f(t)=e^{-3it}sin2t，求 F(ω)",
+      "box": [
+        432,
+        446.77,
+        768,
+        524.0
+      ],
+      "anchor": [
+        435,
+        460
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "left",
+      "preferred_align": "left",
+      "x_end": null,
+      "max_width": 330,
+      "max_height": 74.23,
+      "font_size": 10.23,
+      "line_height": 16.5,
+      "est_lines": 4,
+      "est_total_height": 66.0,
+      "fits": true,
+      "note": ""
+    },
+    {
+      "page": 21,
+      "q": "三、1(3)",
+      "section": "第7章 习题课（解答 1(3)–(6)、卷积分段、微分方程）",
+      "kind": "solution",
+      "answer": "解：f_{1}(t-1)=e^{2}e^{-2t}u(t-1)，F_{1}(ω)=1/[i(ω+2)]+πδ(ω+2)\nf(t)=tf_{1}(t-1)=(t-1)f_{1}(t-1)+f_{1}(t-1)\nF(ω)=e^{-iω}[F_{1}+iF_{1}′]\n=e^{-iω}[1/(i(ω+2))-1/(ω+2)^{2}+πδ(ω+2)+iπδ′(ω+2)]",
+      "question_text": "f(t)=tf₁(t-1)，f₁(t)=e^{-2t}u(t)",
+      "box": [
+        87,
+        132.13,
+        420.0,
+        195.48
+      ],
+      "anchor": [
+        90,
+        142
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "left",
+      "preferred_align": "left",
+      "x_end": null,
+      "max_width": 327.0,
+      "max_height": 60.35,
+      "font_size": 9.3,
+      "line_height": 15.0,
+      "est_lines": 4,
+      "est_total_height": 60.0,
+      "fits": true,
+      "note": ""
+    },
+    {
+      "page": 21,
+      "q": "三、1(4)",
+      "section": "第7章 习题课（解答 1(3)–(6)、卷积分段、微分方程）",
+      "kind": "solution",
+      "answer": "解：cos3t=(e^{i3t}+e^{-i3t})/2\nF[u(t)e^{i3t}]=πδ(ω-3)+1/[i(ω-3)]\nF[u(t)e^{-i3t}]=πδ(ω+3)+1/[i(ω+3)]\n故 F(ω)=(π/2)[δ(ω-3)+δ(ω+3)]+ω/[i(ω^{2}-9)]",
+      "question_text": "f(t)=u(t)cos3t，求 F(ω)",
+      "box": [
+        87,
+        212.77,
+        420.0,
+        294.69
+      ],
+      "anchor": [
+        90,
+        226
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "left",
+      "preferred_align": "left",
+      "x_end": null,
+      "max_width": 327.0,
+      "max_height": 78.92,
+      "font_size": 10.23,
+      "line_height": 16.5,
+      "est_lines": 4,
+      "est_total_height": 66.0,
+      "fits": true,
+      "note": ""
+    },
+    {
+      "page": 21,
+      "q": "三、1(5)",
+      "section": "第7章 习题课（解答 1(3)–(6)、卷积分段、微分方程）",
+      "kind": "solution",
+      "answer": "解：sin^{2}t=(1-cos2t)/2=1/2-(e^{i2t}+e^{-i2t})/4\nf(t)=e^{2it}/2-e^{i4t}/4-1/4\n由 F[1]=2πδ(ω)，F[e^{iω_{0}t}]=2πδ(ω-ω_{0})\n得 F(ω)=πδ(ω-2)-(π/2)δ(ω-4)-(π/2)δ(ω)",
+      "question_text": "f(t)=e^{2it}sin²t，求 F(ω)",
+      "box": [
+        87,
+        315.37,
+        420.0,
+        404.06
+      ],
+      "anchor": [
+        90,
+        328
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "left",
+      "preferred_align": "left",
+      "x_end": null,
+      "max_width": 327.0,
+      "max_height": 85.69,
+      "font_size": 10.23,
+      "line_height": 16.5,
+      "est_lines": 4,
+      "est_total_height": 66.0,
+      "fits": true,
+      "note": ""
+    },
+    {
+      "page": 21,
+      "q": "(6)",
+      "section": "第7章 习题课（解答 1(3)–(6)、卷积分段、微分方程）",
+      "kind": "solution",
+      "answer": "解：F[tu(t)]=i·d/dω[πδ(ω)+1/(iω)]\n=iπδ′(ω)-1/ω^{2}\n由频移性质（ω→ω-ω_{0}）\nF(ω)=iπδ′(ω-ω_{0})-1/(ω-ω_{0})^{2}",
+      "question_text": "f(t)=tu(t)e^{iω_{0}t}，求 F(ω)",
+      "box": [
+        87,
+        424.57,
+        420.0,
+        524.0
+      ],
+      "anchor": [
+        90,
+        437
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "left",
+      "preferred_align": "left",
+      "x_end": null,
+      "max_width": 327.0,
+      "max_height": 96.43,
+      "font_size": 10.23,
+      "line_height": 16.5,
+      "est_lines": 4,
+      "est_total_height": 66.0,
+      "fits": true,
+      "note": ""
+    },
+    {
+      "page": 21,
+      "q": "2",
+      "section": "第7章 习题课（解答 1(3)–(6)、卷积分段、微分方程）",
+      "kind": "solution",
+      "answer": "解：f_{1}*f_{2}=∫f_{1}(τ)f_{2}(t-τ)dτ\nf_{2}(t-τ)=1 即 t-1≤τ≤t+1\n故在 τ∈[max(0,t-1),min(1,t+1)] 上积分 ∫(1-τ)dτ\n当 -1<t≤0：∫_{0}^{t+1}(1-τ)dτ=(t+1)-(t+1)^{2}/2\n当 0<t≤1：∫_{0}^{1}(1-τ)dτ=1/2\n当 1<t≤2：∫_{t-1}^{1}(1-τ)dτ=(2-t)^{2}/2\n当 t≤-1 或 t>2：f_{1}*f_{2}=0\n综上 f_{1}*f_{2}= { (t+1)-(t+1)^{2}/2，-1<t≤0；\n              1/2，0<t≤1；\n              (2-t)^{2}/2，1<t≤2；\n              0，其它 }",
+      "question_text": "f₁(t)=1-t (0≤t≤1)，f₂(t)=1 (|t|≤1)，其余为 0，求 f₁*f₂",
+      "box": [
+        432,
+        132.96,
+        770,
+        337.59
+      ],
+      "anchor": [
+        435,
+        146
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "left",
+      "preferred_align": "left",
+      "x_end": null,
+      "max_width": 332,
+      "max_height": 201.63,
+      "font_size": 10.04,
+      "line_height": 16.2,
+      "est_lines": 11,
+      "est_total_height": 178.2,
+      "fits": true,
+      "note": ""
+    },
+    {
+      "page": 21,
+      "q": "3",
+      "section": "第7章 习题课（解答 1(3)–(6)、卷积分段、微分方程）",
+      "kind": "solution",
+      "answer": "解：对方程取傅氏变换，设 x(t) 在 ±∞ 衰减\niωX(ω)+2X(ω)=1\nX(ω)=1/(2+iω)\n而 F[e^{-2t}u(t)]=1/(2+iω)\n故 x(t)=e^{-2t}u(t)",
+      "question_text": "利用傅里叶变换求 x′(t)+2x(t)=δ(t)（-∞<t<+∞）的解 x(t)",
+      "box": [
+        432,
+        394.07,
+        770,
+        524.0
+      ],
+      "anchor": [
+        435,
+        407
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "left",
+      "preferred_align": "left",
+      "x_end": null,
+      "max_width": 332,
+      "max_height": 126.93,
+      "font_size": 10.23,
+      "line_height": 16.5,
+      "est_lines": 5,
+      "est_total_height": 82.5,
+      "fits": true,
+      "note": ""
+    },
+    {
+      "page": 22,
+      "q": "1",
+      "section": "8.1 拉普拉斯变换的概念",
+      "kind": "solution",
+      "answer": "解：ω_{0}=1/2，\nF(s)=s/(s^{2}+1/4)\n=4s/(4s^{2}+1)",
+      "question_text": "f(t)=cos(½t)，求 F(s)",
+      "box": [
+        82,
+        199.41,
+        216,
+        310.61
+      ],
+      "anchor": [
+        85,
+        212
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "left",
+      "preferred_align": "left",
+      "x_end": null,
+      "max_width": 128,
+      "max_height": 108.2,
+      "font_size": 9.92,
+      "line_height": 16,
+      "est_lines": 3,
+      "est_total_height": 48,
+      "fits": true,
+      "note": ""
+    },
+    {
+      "page": 22,
+      "q": "2",
+      "section": "8.1 拉普拉斯变换的概念",
+      "kind": "solution",
+      "answer": "解：F(s)=1/(s+2)，\nRe s>-2",
+      "question_text": "f(t)=e^{-2t}，求 F(s)",
+      "box": [
+        267,
+        199.08,
+        418,
+        310.28
+      ],
+      "anchor": [
+        270,
+        212
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "left",
+      "preferred_align": "left",
+      "x_end": null,
+      "max_width": 145,
+      "max_height": 108.2,
+      "font_size": 9.92,
+      "line_height": 16,
+      "est_lines": 2,
+      "est_total_height": 32,
+      "fits": true,
+      "note": ""
+    },
+    {
+      "page": 22,
+      "q": "3",
+      "section": "8.1 拉普拉斯变换的概念",
+      "kind": "solution",
+      "answer": "解：F(s)=3!/s^{4}=6/s^{4}",
+      "question_text": "f(t)=t³，求 F(s)",
+      "box": [
+        82,
+        332.08,
+        218,
+        524.0
+      ],
+      "anchor": [
+        85,
+        345
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "left",
+      "preferred_align": "left",
+      "x_end": null,
+      "max_width": 130,
+      "max_height": 188.92,
+      "font_size": 9.92,
+      "line_height": 16,
+      "est_lines": 1,
+      "est_total_height": 16,
+      "fits": true,
+      "note": ""
+    },
+    {
+      "page": 22,
+      "q": "4",
+      "section": "8.1 拉普拉斯变换的概念",
+      "kind": "solution",
+      "answer": "解：sin^{2}3t=(1-cos6t)/2\nF(s)=1/2[1/s-s/(s^{2}+36)]\n=18/[s(s^{2}+36)]",
+      "question_text": "f(t)=sin²3t，求 F(s)",
+      "box": [
+        267,
+        332.08,
+        418,
+        524.0
+      ],
+      "anchor": [
+        270,
+        345
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "left",
+      "preferred_align": "left",
+      "x_end": null,
+      "max_width": 145,
+      "max_height": 188.92,
+      "font_size": 9.92,
+      "line_height": 16,
+      "est_lines": 3,
+      "est_total_height": 48,
+      "fits": true,
+      "note": ""
+    },
+    {
+      "page": 22,
+      "q": "5",
+      "section": "8.1 拉普拉斯变换的概念",
+      "kind": "solution",
+      "answer": "解：F(s)=1/(s-3)-2",
+      "question_text": "f(t)=e^{3t}-2δ(t)，求 F(s)",
+      "box": [
+        432,
+        112.57,
+        768,
+        247.32
+      ],
+      "anchor": [
+        435,
+        125
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "left",
+      "preferred_align": "left",
+      "x_end": null,
+      "max_width": 330,
+      "max_height": 131.75,
+      "font_size": 9.92,
+      "line_height": 16,
+      "est_lines": 1,
+      "est_total_height": 16,
+      "fits": true,
+      "note": ""
+    },
+    {
+      "page": 22,
+      "q": "6",
+      "section": "8.1 拉普拉斯变换的概念",
+      "kind": "solution",
+      "answer": "解：δ(t)cos2t=cos0·δ(t)=δ(t)，\n故 F(s)=1-2/(s^{2}+4)",
+      "question_text": "f(t)=cos2t·δ(t)-sin2t·u(t)，求 F(s)",
+      "box": [
+        432,
+        267.48,
+        768,
+        524.0
+      ],
+      "anchor": [
+        435,
+        280
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "left",
+      "preferred_align": "left",
+      "x_end": null,
+      "max_width": 330,
+      "max_height": 253.52,
+      "font_size": 9.92,
+      "line_height": 16,
+      "est_lines": 2,
+      "est_total_height": 32,
+      "fits": true,
+      "note": "按定稿口径：δ(t) 取样 cos0=1"
+    },
+    {
+      "page": 23,
+      "q": "1(1)",
+      "section": "8.2 拉普拉斯变换的性质（一）",
+      "kind": "solution",
+      "answer": "解：L[cos3t]=s/(s^{2}+9)\n由 L[tf(t)]=-F′(s)\nF(s)=-d/ds[s/(s^{2}+9)]=(s^{2}-9)/(s^{2}+9)^{2}",
+      "question_text": "f(t)=t·cos3t，求 F(s)",
+      "box": [
+        87,
+        158.28,
+        420.0,
+        213.86
+      ],
+      "anchor": [
+        90,
+        170
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "left",
+      "preferred_align": "left",
+      "x_end": null,
+      "max_width": 327.0,
+      "max_height": 52.58,
+      "font_size": 9.8,
+      "line_height": 15.8,
+      "est_lines": 3,
+      "est_total_height": 47.4,
+      "fits": true,
+      "note": ""
+    },
+    {
+      "page": 23,
+      "q": "1(2)",
+      "section": "8.2 拉普拉斯变换的性质（一）",
+      "kind": "solution",
+      "answer": "解：由频移性质 s→s+2\nF(s)=[2(s+2)-15]/[(s+2)^{2}+9]\n=(2s-11)/(s^{2}+4s+13)",
+      "question_text": "f(t)=e^{-2t}(2cos3t-5sin3t)，求 F(s)",
+      "box": [
+        87,
+        238.07,
+        420.0,
+        295.54
+      ],
+      "anchor": [
+        90,
+        250
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "left",
+      "preferred_align": "left",
+      "x_end": null,
+      "max_width": 327.0,
+      "max_height": 54.47,
+      "font_size": 9.8,
+      "line_height": 15.8,
+      "est_lines": 3,
+      "est_total_height": 47.4,
+      "fits": true,
+      "note": ""
+    },
+    {
+      "page": 23,
+      "q": "1(3)",
+      "section": "8.2 拉普拉斯变换的性质（一）",
+      "kind": "solution",
+      "answer": "解：δ(t-2)e^{3t}=e^{6}δ(t-2)，故 F(s)=e^{6-2s}",
+      "question_text": "f(t)=δ(t-2)e^{3t}，求 F(s)",
+      "box": [
+        87,
+        315.37,
+        420.0,
+        390.57
+      ],
+      "anchor": [
+        90,
+        326
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "left",
+      "preferred_align": "left",
+      "x_end": null,
+      "max_width": 327.0,
+      "max_height": 72.2,
+      "font_size": 9.92,
+      "line_height": 16,
+      "est_lines": 1,
+      "est_total_height": 16,
+      "fits": true,
+      "note": "按定稿口径 δ(t-2)e^{3t}"
+    },
+    {
+      "page": 23,
+      "q": "1(4)",
+      "section": "8.2 拉普拉斯变换的性质（一）",
+      "kind": "solution",
+      "answer": "解：L[t^{2}sin2t]=d^{2}/ds^{2}[2/(s^{2}+4)]\n=4(3s^{2}-4)/(s^{2}+4)^{3}\nL[3δ(t-2)]=3e^{-2s}\n故 F(s)=4(3s^{2}-4)/(s^{2}+4)^{3}+3e^{-2s}",
+      "question_text": "f(t)=t²sin2t+3δ(t-2)，求 F(s)",
+      "box": [
+        87,
+        409.08,
+        420.0,
+        524.0
+      ],
+      "anchor": [
+        90,
+        422
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "left",
+      "preferred_align": "left",
+      "x_end": null,
+      "max_width": 327.0,
+      "max_height": 111.92,
+      "font_size": 9.92,
+      "line_height": 16,
+      "est_lines": 4,
+      "est_total_height": 64,
+      "fits": true,
+      "note": ""
+    },
+    {
+      "page": 23,
+      "q": "1(5)",
+      "section": "8.2 拉普拉斯变换的性质（一）",
+      "kind": "solution",
+      "answer": "解：L[sin2t]=2/(s^{2}+4)\n频移 s→s-3 得 L[e^{3t}sin2t]=2/[(s-3)^{2}+4]\n由 L[tf]=-F′(s)\nF(s)=4(s-3)/[(s-3)^{2}+4]^{2}",
+      "question_text": "f(t)=t·e^{3t}·sin2t，求 F(s)",
+      "box": [
+        432,
+        113.08,
+        770,
+        197.83
+      ],
+      "anchor": [
+        435,
+        126
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "left",
+      "preferred_align": "left",
+      "x_end": null,
+      "max_width": 332,
+      "max_height": 81.75,
+      "font_size": 9.92,
+      "line_height": 16,
+      "est_lines": 4,
+      "est_total_height": 64,
+      "fits": true,
+      "note": ""
+    },
+    {
+      "page": 23,
+      "q": "1(6)",
+      "section": "8.2 拉普拉斯变换的性质（一）",
+      "kind": "solution",
+      "answer": "解：记积分变量为 τ，f(t)=∫_{0}^{t}e^{-2τ}cos3τdτ\n由积分性质 L[∫_{0}^{t}g(τ)dτ]=G(s)/s\nG(s)=(s+2)/[(s+2)^{2}+9]\n故 F(s)=(s+2)/[s((s+2)^{2}+9)]\n=(s+2)/[s(s^{2}+4s+13)]",
+      "question_text": "f(t)=∫₀ᵗ e^{-2τ}cos3τ dτ，求 F(s)",
+      "box": [
+        432,
+        227.41,
+        770,
+        336.87
+      ],
+      "anchor": [
+        435,
+        240
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "left",
+      "preferred_align": "left",
+      "x_end": null,
+      "max_width": 332,
+      "max_height": 106.46,
+      "font_size": 9.92,
+      "line_height": 16,
+      "est_lines": 5,
+      "est_total_height": 80,
+      "fits": true,
+      "note": "原卷积分变量也印成 t，按哑变量 τ 处理"
+    },
+    {
+      "page": 23,
+      "q": "2",
+      "section": "8.2 拉普拉斯变换的性质（一）",
+      "kind": "solution",
+      "answer": "解：令 g(t)=e^{-3t}-e^{-5t}，G(s)=1/(s+3)-1/(s+5)\n由 L[g(t)/t]=∫_{s}^{+∞}G(u)du\n=∫_{s}^{+∞}[1/(u+3)-1/(u+5)]du\n=ln[(s+5)/(s+3)]\n令 s=0，得 ∫_{0}^{+∞}(e^{-3t}-e^{-5t})/t·dt=ln(5/3)",
+      "question_text": "利用拉氏变换计算 ∫₀^{+∞}(e^{-3t}-e^{-5t})/t dt",
+      "box": [
+        432,
+        395.37,
+        770,
+        524.0
+      ],
+      "anchor": [
+        435,
+        408
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "left",
+      "preferred_align": "left",
+      "x_end": null,
+      "max_width": 332,
+      "max_height": 125.63,
+      "font_size": 9.92,
+      "line_height": 16,
+      "est_lines": 5,
+      "est_total_height": 80,
+      "fits": true,
+      "note": ""
+    },
+    {
+      "page": 24,
+      "q": "1",
+      "section": "8.3 拉普拉斯变换的性质（二）+ 8.4 拉普拉斯逆变换",
+      "kind": "solution",
+      "answer": "解：L[t]=1/s^{2}，L[e^{-2t}]=1/(s+2)\nF(s)=1/[s^{2}(s+2)]=A/s+B/s^{2}+C/(s+2)\n得 A=-1/4，B=1/2，C=1/4\n故 t*e^{-2t}=1/2·t-1/4+1/4·e^{-2t}",
+      "question_text": "t * e^{-2t}，求卷积",
+      "box": [
+        87,
+        160.32,
+        420.0,
+        297.23
+      ],
+      "anchor": [
+        90,
+        172
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "left",
+      "preferred_align": "left",
+      "x_end": null,
+      "max_width": 327.0,
+      "max_height": 133.91,
+      "font_size": 10.54,
+      "line_height": 17,
+      "est_lines": 4,
+      "est_total_height": 68,
+      "fits": true,
+      "note": ""
+    },
+    {
+      "page": 24,
+      "q": "2",
+      "section": "8.3 拉普拉斯变换的性质（二）+ 8.4 拉普拉斯逆变换",
+      "kind": "solution",
+      "answer": "解：F(s)=2/[(s+1)(s^{2}+4)]\n=2/[5(s+1)]+(-2s+2)/[5(s^{2}+4)]\n故 e^{-t}*sin2t=2/5·e^{-t}-2/5·cos2t\n+1/5·sin2t",
+      "question_text": "e^{-t} * sin2t，求卷积",
+      "box": [
+        87,
+        316.32,
+        420.0,
+        524.0
+      ],
+      "anchor": [
+        90,
+        328
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "left",
+      "preferred_align": "left",
+      "x_end": null,
+      "max_width": 327.0,
+      "max_height": 204.68,
+      "font_size": 10.54,
+      "line_height": 17,
+      "est_lines": 4,
+      "est_total_height": 68,
+      "fits": true,
+      "note": ""
+    },
+    {
+      "page": 24,
+      "q": "1",
+      "section": "8.3 拉普拉斯变换的性质（二）+ 8.4 拉普拉斯逆变换",
+      "kind": "solution",
+      "answer": "解：F(s)=s/(s+3)=1-3/(s+3)\n故 f(t)=δ(t)-3e^{-3t}",
+      "question_text": "F(s)=s/(s+3)，求 f(t)",
+      "box": [
+        432,
+        168.24,
+        588,
+        310.48
+      ],
+      "anchor": [
+        435,
+        181
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "left",
+      "preferred_align": "left",
+      "x_end": null,
+      "max_width": 150,
+      "max_height": 139.24,
+      "font_size": 9.92,
+      "line_height": 16,
+      "est_lines": 2,
+      "est_total_height": 32,
+      "fits": true,
+      "note": ""
+    },
+    {
+      "page": 24,
+      "q": "2",
+      "section": "8.3 拉普拉斯变换的性质（二）+ 8.4 拉普拉斯逆变换",
+      "kind": "solution",
+      "answer": "解：F(s)=2s/(s^{2}+9)+5/(s^{2}+9)\n=2·s/(s^{2}+9)+5/3·3/(s^{2}+9)\n故 f(t)=2cos3t+5/3·sin3t",
+      "question_text": "F(s)=2s/(s²+9)+5/(s²+9)，求 f(t)",
+      "box": [
+        597,
+        168.24,
+        771,
+        310.48
+      ],
+      "anchor": [
+        600,
+        181
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "left",
+      "preferred_align": "left",
+      "x_end": null,
+      "max_width": 168,
+      "max_height": 139.24,
+      "font_size": 9.92,
+      "line_height": 16,
+      "est_lines": 3,
+      "est_total_height": 48,
+      "fits": true,
+      "note": ""
+    },
+    {
+      "page": 24,
+      "q": "3",
+      "section": "8.3 拉普拉斯变换的性质（二）+ 8.4 拉普拉斯逆变换",
+      "kind": "solution",
+      "answer": "解：由 L[t]=1/s^{2} 及频移\nf(t)=te^{2t}",
+      "question_text": "F(s)=1/(s-2)²，求 f(t)",
+      "box": [
+        432,
+        347.08,
+        578,
+        524.0
+      ],
+      "anchor": [
+        435,
+        360
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "left",
+      "preferred_align": "left",
+      "x_end": null,
+      "max_width": 140,
+      "max_height": 173.92,
+      "font_size": 9.92,
+      "line_height": 16,
+      "est_lines": 2,
+      "est_total_height": 32,
+      "fits": true,
+      "note": ""
+    },
+    {
+      "page": 24,
+      "q": "4",
+      "section": "8.3 拉普拉斯变换的性质（二）+ 8.4 拉普拉斯逆变换",
+      "kind": "solution",
+      "answer": "解：F(s)=1/[3(s-1)]+2/[3(s+2)]\nf(t)=1/3·e^{t}+2/3·e^{-2t}",
+      "question_text": "F(s)=1/[3(s-1)]+2/[3(s+2)]，求 f(t)",
+      "box": [
+        587,
+        347.08,
+        773,
+        524.0
+      ],
+      "anchor": [
+        590,
+        360
+      ],
+      "anchor_mode": "left_baseline",
+      "align": "left",
+      "preferred_align": "left",
+      "x_end": null,
+      "max_width": 180,
+      "max_height": 173.92,
+      "font_size": 9.92,
+      "line_height": 16,
+      "est_lines": 2,
+      "est_total_height": 32,
+      "fits": true,
+      "note": ""
+    }
+  ]
+}

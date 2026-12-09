@@ -1,0 +1,1 @@
+and subscripts are indicated by \(\underline{\phantom{x}}\).

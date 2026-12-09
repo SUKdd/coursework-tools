@@ -1,0 +1,1076 @@
+{
+  "meta": {
+    "source_pdf": "C:\\Users\\SKDD.I5-14600KF-SKDD\\Desktop\\20026学习‘\\复变函数与积分变换作业 (1).pdf",
+    "part": "part2",
+    "source_pages_1based": [
+      7,
+      12
+    ],
+    "pages_covered": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "page_size_pt": [
+      841.92,
+      595.32
+    ],
+    "orientation": "landscape",
+    "coordinate_origin": "页面左上角，x 向右，y 向下，单位 pt（与 PyMuPDF 一致，非 PDF 原生左下角）",
+    "anchor_semantics": "anchor.baseline_y 为第一行文字基线；mode=left 时 x 为行首左边，mode=center 时 x 为整串水平中心（填空横线/选择括号用）",
+    "ink": "#14204A，不透明度 100%",
+    "font_priority": [
+      "STXingkai",
+      "STKaiti",
+      "KaiTi",
+      "FangSong"
+    ],
+    "jitter": "每字符随机旋转 ±2.5°，基线 ±0.6 pt，字距 ±4%",
+    "font_size_rule": "正文 ≈ 答题区行高的 62%；line_pitch = size_pt/0.62",
+    "markup": "^{...} 上标、_{...} 下标；每行已在 text_lines 中拆好，无需再按 \\n 切；减号用 U+2212",
+    "layout_note": "A4 横版双栏：左栏 x≈72–410，竖分隔线 x≈419.3，右栏 x≈431.5–790；页脚页码 y≈540，书写不得越过 y≈520",
+    "warning": "suggest 已避开印刷题干/题号/边框/横线；重渲染若行高超出，请缩字号而不要下移压字",
+    "revision_notes": [
+      "p8 第3题：题干指数为 e^{(π/2)ξ}（原底稿误作 e^{πξ}），答案改为 f′(i)=−π^{2}、f′(3−4i)=0",
+      "p11 填空1：∫_C Im z dz=(2+i)/2（原底稿误作 2）",
+      "p11 填空4：∮_{|z|=1} z̄/z dz=0（原底稿误作 2πi）",
+      "p11 选择5：|z|=1 时 π/2 在圆外，积分=0，选 C（原底稿误作 A）"
+    ]
+  },
+  "pages": [
+    {
+      "page": 7,
+      "section": "3.2 柯西积分定理",
+      "items": [
+        {
+          "no": "1(1)",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  奇点 z=−2i，|−2i|=2>1，在 C 外。",
+            "被积函数在 C 内解析，由柯西积分定理",
+            "∮_{C} cos z/(z+2i)dz=0 。"
+          ],
+          "anchor": {
+            "x": 77,
+            "baseline_y": 210.6,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 77,
+            "y": 199,
+            "w": 178,
+            "h": 114
+          },
+          "avail": {
+            "x": 74,
+            "y": 196,
+            "w": 184,
+            "h": 120
+          },
+          "size_pt": 13.5,
+          "line_pitch": 21.8,
+          "est_lines": 5,
+          "est_total_h": 108.9
+        },
+        {
+          "no": "1(2)",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  z^{2}+2z+4=0，根为 z=−1±√3 i，",
+            "|z|=2>1，两根均在 C 外。f(z) 在 C 内解析，",
+            "故积分 = 0 。"
+          ],
+          "anchor": {
+            "x": 265,
+            "baseline_y": 211.0,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 265,
+            "y": 199,
+            "w": 142,
+            "h": 114
+          },
+          "avail": {
+            "x": 262,
+            "y": 196,
+            "w": 148,
+            "h": 120
+          },
+          "size_pt": 14.0,
+          "line_pitch": 22.6,
+          "est_lines": 5,
+          "est_total_h": 112.9
+        },
+        {
+          "no": "2(1)",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  ∫e^{2z}dz=(1/2)e^{2z}",
+            "原式=(1/2)e^{2z}|_{−πi}^{3πi}",
+            "=(1/2)[e^{6πi}−e^{−2πi}]",
+            "=(1/2)(1−1)=0 。"
+          ],
+          "anchor": {
+            "x": 79,
+            "baseline_y": 388.3,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 79,
+            "y": 375,
+            "w": 170,
+            "h": 134
+          },
+          "avail": {
+            "x": 76,
+            "y": 372,
+            "w": 176,
+            "h": 140
+          },
+          "size_pt": 15.5,
+          "line_pitch": 25.0,
+          "est_lines": 4,
+          "est_total_h": 100.0
+        },
+        {
+          "no": "2(2)",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  ∫z cos z dz",
+            "=z sin z+cos z",
+            "=[z sin z+cos z]|_{0}^{i}",
+            "=i sin i+cos i−1",
+            "=(cosh1−sinh1)−1",
+            "=1/e−1 。"
+          ],
+          "anchor": {
+            "x": 261,
+            "baseline_y": 386.8,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 261,
+            "y": 375,
+            "w": 144,
+            "h": 134
+          },
+          "avail": {
+            "x": 258,
+            "y": 372,
+            "w": 150,
+            "h": 140
+          },
+          "size_pt": 13.75,
+          "line_pitch": 22.2,
+          "est_lines": 6,
+          "est_total_h": 133.1
+        },
+        {
+          "no": "3(1)",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  z^{2}+2z−3=(z−1)(z+3)，根 z=1, z=−3；",
+            "|z|=2 内只有 z=1。",
+            "Res[f,1]=(5z+3)/(z+3)|_{z=1}=8/4=2",
+            "故 I=2πi·2=4πi 。"
+          ],
+          "anchor": {
+            "x": 437,
+            "baseline_y": 163.3,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 437,
+            "y": 150,
+            "w": 326,
+            "h": 105
+          },
+          "avail": {
+            "x": 434,
+            "y": 147,
+            "w": 332,
+            "h": 111
+          },
+          "size_pt": 15.5,
+          "line_pitch": 25.0,
+          "est_lines": 4,
+          "est_total_h": 100.0
+        },
+        {
+          "no": "3(2)",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  z^{2}−z−2=(z−2)(z+1)，根 z=2, z=−1，",
+            "均在 |z|=3 内。",
+            "Res[f,2]=(2z+1)/(z+1)|_{z=2}=5/3",
+            "Res[f,−1]=(2z+1)/(z−2)|_{z=−1}=1/3",
+            "I=2πi(5/3+1/3)=4πi 。"
+          ],
+          "anchor": {
+            "x": 437,
+            "baseline_y": 319.3,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 437,
+            "y": 306,
+            "w": 326,
+            "h": 203
+          },
+          "avail": {
+            "x": 434,
+            "y": 303,
+            "w": 332,
+            "h": 209
+          },
+          "size_pt": 15.5,
+          "line_pitch": 25.0,
+          "est_lines": 5,
+          "est_total_h": 125.0
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "section": "3.3 柯西积分公式",
+      "items": [
+        {
+          "no": "1(1)",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  f(z)=z/[(9−z^{2})(z+i)]，奇点 z=±3, z=−i。",
+            "|±3|=3>2 在 C 外，z=−i 在 C 内。",
+            "由柯西积分公式",
+            "I=2πi·[z/(9−z^{2})]_{z=−i}",
+            "=2πi·(−i)/(9+1)=2π/10=π/5 。"
+          ],
+          "anchor": {
+            "x": 79,
+            "baseline_y": 196.7,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 79,
+            "y": 184,
+            "w": 330,
+            "h": 119
+          },
+          "avail": {
+            "x": 76,
+            "y": 181,
+            "w": 336,
+            "h": 125
+          },
+          "size_pt": 14.75,
+          "line_pitch": 23.8,
+          "est_lines": 5,
+          "est_total_h": 119.0
+        },
+        {
+          "no": "1(2)",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  奇点 z=−i/3 (在 C 内)，z=2 (在 C 外)。",
+            "I=2πi·[1/(3(z−2))]_{z=−i/3}",
+            "=2πi·(1/3)/(−i/3−2)",
+            "=2πi·[−1/(6+i)]",
+            "=−2π(1+6i)/37 。"
+          ],
+          "anchor": {
+            "x": 79,
+            "baseline_y": 368.3,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 79,
+            "y": 355,
+            "w": 330,
+            "h": 154
+          },
+          "avail": {
+            "x": 76,
+            "y": 352,
+            "w": 336,
+            "h": 160
+          },
+          "size_pt": 15.5,
+          "line_pitch": 25.0,
+          "est_lines": 5,
+          "est_total_h": 125.0
+        },
+        {
+          "no": "2",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  z=1 为 5 阶极点，f(z)=cos πz。",
+            "I=(2πi/4!)·(cos πz)^{(4)}|_{z=1}",
+            "=(2πi/24)·π^{4}cos π",
+            "=(2πi/24)(−π^{4})=−π^{5}i/12 。"
+          ],
+          "anchor": {
+            "x": 437,
+            "baseline_y": 149.3,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 437,
+            "y": 136,
+            "w": 326,
+            "h": 155
+          },
+          "avail": {
+            "x": 434,
+            "y": 133,
+            "w": 332,
+            "h": 161
+          },
+          "size_pt": 15.5,
+          "line_pitch": 25.0,
+          "est_lines": 4,
+          "est_total_h": 100.0
+        },
+        {
+          "no": "3",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  |ξ|=2，f(z)=∮ e^{(π/2)ξ}/(ξ−z)dξ。",
+            "当 |z|<2 时 f(z)=2πi e^{(π/2)z}，",
+            "f′(z)=π^{2}i e^{(π/2)z}。",
+            "|i|=1<2，f′(i)=π^{2}i·e^{iπ/2}=−π^{2}；",
+            "|3−4i|=5>2，f(z)≡0，f′(3−4i)=0 。"
+          ],
+          "anchor": {
+            "x": 437,
+            "baseline_y": 368.3,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 437,
+            "y": 355,
+            "w": 326,
+            "h": 154
+          },
+          "avail": {
+            "x": 434,
+            "y": 352,
+            "w": 332,
+            "h": 160
+          },
+          "size_pt": 15.5,
+          "line_pitch": 25.0,
+          "est_lines": 5,
+          "est_total_h": 125.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "section": "4. 求积分（C 取三种围线）／2.3 解析函数与调和函数",
+      "items": [
+        {
+          "no": "4(1)",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  f(z)=e^{z}/[z^{2}(z−1)]，奇点 z=0(二阶), z=1(一阶)。",
+            "(1) C:|z|=1/2 只含 z=0。",
+            "Res[f,0]=d/dz[e^{z}/(z−1)]|_{z=0}",
+            "=e^{z}(z−2)/(z−1)^{2}|_{z=0}=−2",
+            "I=2πi(−2)=−4πi。"
+          ],
+          "anchor": {
+            "x": 79,
+            "baseline_y": 188.3,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 79,
+            "y": 175,
+            "w": 330,
+            "h": 162
+          },
+          "avail": {
+            "x": 76,
+            "y": 172,
+            "w": 336,
+            "h": 168
+          },
+          "size_pt": 15.5,
+          "line_pitch": 25.0,
+          "est_lines": 5,
+          "est_total_h": 125.0
+        },
+        {
+          "no": "4(2)(3)",
+          "kind": "solution_block",
+          "text_lines": [
+            "(2) C:|z−1|=1/2 只含 z=1。",
+            "Res[f,1]=e^{z}/z^{2}|_{z=1}=e",
+            "I=2πi e。",
+            "(3) C:|z|=2 同时含 z=0, z=1。",
+            "I=2πi(−2+e)=2πi(e−2)。"
+          ],
+          "anchor": {
+            "x": 79,
+            "baseline_y": 360.3,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 79,
+            "y": 347,
+            "w": 330,
+            "h": 162
+          },
+          "avail": {
+            "x": 76,
+            "y": 344,
+            "w": 336,
+            "h": 168
+          },
+          "size_pt": 15.5,
+          "line_pitch": 25.0,
+          "est_lines": 5,
+          "est_total_h": 125.0
+        },
+        {
+          "no": "2.3-1",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  v=e^{px}sin y+x+y+1",
+            "v_{xx}=p^{2}e^{px}sin y，v_{yy}=−e^{px}sin y",
+            "Δv=(p^{2}−1)e^{px}sin y≡0",
+            "因 e^{px}sin y≠0，故 p^{2}=1，p=±1 。"
+          ],
+          "anchor": {
+            "x": 437,
+            "baseline_y": 163.3,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 437,
+            "y": 150,
+            "w": 326,
+            "h": 139
+          },
+          "avail": {
+            "x": 434,
+            "y": 147,
+            "w": 332,
+            "h": 145
+          },
+          "size_pt": 15.5,
+          "line_pitch": 25.0,
+          "est_lines": 4,
+          "est_total_h": 100.0
+        },
+        {
+          "no": "2.3-2(1)",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  u_{x}=−6xy，u_{y}=3y^{2}−3x^{2}",
+            "v_{y}=u_{x}=−6xy ⇒ v=−3xy^{2}+φ(x)",
+            "v_{x}=−3y^{2}+φ′(x)=−u_{y}=3x^{2}−3y^{2}",
+            "⇒ φ′(x)=3x^{2}，φ=x^{3}+C",
+            "f=u+iv=i z^{3}+iC",
+            "f(1)=i+iC=2i ⇒ C=1",
+            "故 f(z)=i(z^{3}+1) 。"
+          ],
+          "anchor": {
+            "x": 437,
+            "baseline_y": 366.6,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 437,
+            "y": 355,
+            "w": 326,
+            "h": 154
+          },
+          "avail": {
+            "x": 434,
+            "y": 352,
+            "w": 332,
+            "h": 160
+          },
+          "size_pt": 13.5,
+          "line_pitch": 21.8,
+          "est_lines": 7,
+          "est_total_h": 152.4
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "section": "2.3 解析函数与调和函数（续）",
+      "items": [
+        {
+          "no": "2(2)",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  由 C-R 方程：",
+            "u_{x}=v_{y}=2x，u_{y}=−v_{x}=−(2y+3)",
+            "u=x^{2}−y^{2}−3y+C",
+            "f=z^{2}+3i z+C",
+            "f(1)=1+3i+C=1+3i ⇒ C=0",
+            "故 f(z)=z^{2}+3iz 。"
+          ],
+          "anchor": {
+            "x": 79,
+            "baseline_y": 130.5,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 79,
+            "y": 118,
+            "w": 330,
+            "h": 141
+          },
+          "avail": {
+            "x": 76,
+            "y": 115,
+            "w": 336,
+            "h": 147
+          },
+          "size_pt": 14.5,
+          "line_pitch": 23.4,
+          "est_lines": 6,
+          "est_total_h": 140.3
+        },
+        {
+          "no": "2(3)",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  已知 u−v=x^{2}−y^{2}。",
+            "因 (1+i)f=(u−v)+i(u+v) 解析，",
+            "令 U=u−v=x^{2}−y^{2}，V=u+v。",
+            "V_{y}=U_{x}=2x ⇒ V=2xy+φ(x)",
+            "V_{x}=2y+φ′(x)=−U_{y}=2y ⇒ φ′=0",
+            "故 V=2xy+C",
+            "f=(U+iV)/(1+i)=(z^{2}+iC)/(1+i)",
+            "=(1−i)z^{2}/2+C(1+i)/2",
+            "即 f(z)=(1−i)z^{2}/2+C′(1+i) (C′ 为实常数)。"
+          ],
+          "anchor": {
+            "x": 79,
+            "baseline_y": 302.9,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 79,
+            "y": 290,
+            "w": 330,
+            "h": 219
+          },
+          "avail": {
+            "x": 76,
+            "y": 287,
+            "w": 336,
+            "h": 225
+          },
+          "size_pt": 15.0,
+          "line_pitch": 24.2,
+          "est_lines": 9,
+          "est_total_h": 217.7
+        },
+        {
+          "no": "3",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  验证：",
+            "v_{x}=−2xy/(x^{2}+y^{2})^{2}",
+            "v_{y}=(x^{2}−y^{2})/(x^{2}+y^{2})^{2}",
+            "v_{xx}+v_{yy}=0，故 v 为调和函数。",
+            "由 C-R：u_{x}=v_{y}，u_{y}=−v_{x}",
+            "u=−x/(x^{2}+y^{2})+C",
+            "f=u+iv=−1/z+C",
+            "f(2)=−1/2+C=0 ⇒ C=1/2",
+            "故 f(z)=1/2−1/z=(z−2)/(2z) 。"
+          ],
+          "anchor": {
+            "x": 437,
+            "baseline_y": 180.3,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 437,
+            "y": 167,
+            "w": 326,
+            "h": 342
+          },
+          "avail": {
+            "x": 434,
+            "y": 164,
+            "w": 332,
+            "h": 348
+          },
+          "size_pt": 15.5,
+          "line_pitch": 25.0,
+          "est_lines": 9,
+          "est_total_h": 225.0
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "section": "第3章 习题课（填空题／选择题）",
+      "items": [
+        {
+          "no": "一.1",
+          "kind": "blank",
+          "text_lines": [
+            "(2+i)/2"
+          ],
+          "anchor": {
+            "x": 326.5,
+            "baseline_y": 152.5,
+            "mode": "center"
+          },
+          "suggest": {
+            "x": 297.5,
+            "y": 138.8,
+            "w": 58.0,
+            "h": 16.8
+          },
+          "avail": {
+            "x": 297.5,
+            "y": 138.8,
+            "w": 58.0,
+            "h": 16.8
+          },
+          "size_pt": 12.5,
+          "line_pitch": 20.2
+        },
+        {
+          "no": "一.2",
+          "kind": "blank",
+          "text_lines": [
+            "π^{2}i/3"
+          ],
+          "anchor": {
+            "x": 361.2,
+            "baseline_y": 208.5,
+            "mode": "center"
+          },
+          "suggest": {
+            "x": 335.2,
+            "y": 194.8,
+            "w": 52.0,
+            "h": 16.8
+          },
+          "avail": {
+            "x": 335.2,
+            "y": 194.8,
+            "w": 52.0,
+            "h": 16.8
+          },
+          "size_pt": 12.5,
+          "line_pitch": 20.2
+        },
+        {
+          "no": "一.3",
+          "kind": "blank",
+          "text_lines": [
+            "−1"
+          ],
+          "anchor": {
+            "x": 361.0,
+            "baseline_y": 249.5,
+            "mode": "center"
+          },
+          "suggest": {
+            "x": 322.0,
+            "y": 235.2,
+            "w": 78.0,
+            "h": 17.3
+          },
+          "avail": {
+            "x": 322.0,
+            "y": 235.2,
+            "w": 78.0,
+            "h": 17.3
+          },
+          "size_pt": 13.0,
+          "line_pitch": 21.0
+        },
+        {
+          "no": "一.4",
+          "kind": "blank",
+          "text_lines": [
+            "0"
+          ],
+          "anchor": {
+            "x": 170.4,
+            "baseline_y": 286.5,
+            "mode": "center"
+          },
+          "suggest": {
+            "x": 134.4,
+            "y": 272.2,
+            "w": 72.0,
+            "h": 17.3
+          },
+          "avail": {
+            "x": 134.4,
+            "y": 272.2,
+            "w": 72.0,
+            "h": 17.3
+          },
+          "size_pt": 13.0,
+          "line_pitch": 21.0
+        },
+        {
+          "no": "二.1",
+          "kind": "paren",
+          "text_lines": [
+            "D"
+          ],
+          "anchor": {
+            "x": 379.0,
+            "baseline_y": 339.6,
+            "mode": "center"
+          },
+          "suggest": {
+            "x": 366.0,
+            "y": 325.9,
+            "w": 26.0,
+            "h": 16.8
+          },
+          "avail": {
+            "x": 366.0,
+            "y": 325.9,
+            "w": 26.0,
+            "h": 16.8
+          },
+          "size_pt": 12.5,
+          "line_pitch": 20.2
+        },
+        {
+          "no": "二.2",
+          "kind": "paren",
+          "text_lines": [
+            "A"
+          ],
+          "anchor": {
+            "x": 163.0,
+            "baseline_y": 443.4,
+            "mode": "center"
+          },
+          "suggest": {
+            "x": 150.0,
+            "y": 429.6,
+            "w": 26.0,
+            "h": 16.8
+          },
+          "avail": {
+            "x": 150.0,
+            "y": 429.6,
+            "w": 26.0,
+            "h": 16.8
+          },
+          "size_pt": 12.5,
+          "line_pitch": 20.2
+        },
+        {
+          "no": "二.3",
+          "kind": "paren",
+          "text_lines": [
+            "B"
+          ],
+          "anchor": {
+            "x": 632.7,
+            "baseline_y": 115.9,
+            "mode": "center"
+          },
+          "suggest": {
+            "x": 619.7,
+            "y": 102.2,
+            "w": 26.0,
+            "h": 16.8
+          },
+          "avail": {
+            "x": 619.7,
+            "y": 102.2,
+            "w": 26.0,
+            "h": 16.8
+          },
+          "size_pt": 12.5,
+          "line_pitch": 20.2
+        },
+        {
+          "no": "二.4",
+          "kind": "paren",
+          "text_lines": [
+            "A"
+          ],
+          "anchor": {
+            "x": 706.5,
+            "baseline_y": 178.2,
+            "mode": "center"
+          },
+          "suggest": {
+            "x": 693.5,
+            "y": 164.4,
+            "w": 26.0,
+            "h": 16.8
+          },
+          "avail": {
+            "x": 693.5,
+            "y": 164.4,
+            "w": 26.0,
+            "h": 16.8
+          },
+          "size_pt": 12.5,
+          "line_pitch": 20.2
+        },
+        {
+          "no": "二.5",
+          "kind": "paren",
+          "text_lines": [
+            "C"
+          ],
+          "anchor": {
+            "x": 625.2,
+            "baseline_y": 256.0,
+            "mode": "center"
+          },
+          "suggest": {
+            "x": 612.2,
+            "y": 242.2,
+            "w": 26.0,
+            "h": 16.8
+          },
+          "avail": {
+            "x": 612.2,
+            "y": 242.2,
+            "w": 26.0,
+            "h": 16.8
+          },
+          "size_pt": 12.5,
+          "line_pitch": 20.2
+        },
+        {
+          "no": "二.6",
+          "kind": "paren",
+          "text_lines": [
+            "D"
+          ],
+          "anchor": {
+            "x": 688.0,
+            "baseline_y": 343.6,
+            "mode": "center"
+          },
+          "suggest": {
+            "x": 675.0,
+            "y": 329.9,
+            "w": 26.0,
+            "h": 16.8
+          },
+          "avail": {
+            "x": 675.0,
+            "y": 329.9,
+            "w": 26.0,
+            "h": 16.8
+          },
+          "size_pt": 12.5,
+          "line_pitch": 20.2
+        },
+        {
+          "no": "二.说明",
+          "kind": "solution_block",
+          "text_lines": [
+            "u,v 可微且 C-R 成立 ⇒ 可导。"
+          ],
+          "anchor": {
+            "x": 437,
+            "baseline_y": 489.8,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 437,
+            "y": 479,
+            "w": 280,
+            "h": 30
+          },
+          "avail": {
+            "x": 434,
+            "y": 476,
+            "w": 286,
+            "h": 36
+          },
+          "size_pt": 12.5,
+          "line_pitch": 20.2,
+          "est_lines": 1,
+          "est_total_h": 20.2
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "section": "三、计算下列积分／四、已知 v 求解析函数 f(z)",
+      "items": [
+        {
+          "no": "三.1",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  z=−1 在 |z|=2 内，",
+            "f(z)=3z^{2}+7z+1 解析，由柯西积分公式",
+            "I=2πi·f(−1)=2πi(3−7+1)",
+            "=2πi·(−3)=−6πi 。"
+          ],
+          "anchor": {
+            "x": 79,
+            "baseline_y": 165.3,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 79,
+            "y": 152,
+            "w": 330,
+            "h": 165
+          },
+          "avail": {
+            "x": 76,
+            "y": 149,
+            "w": 336,
+            "h": 171
+          },
+          "size_pt": 15.5,
+          "line_pitch": 25.0,
+          "est_lines": 4,
+          "est_total_h": 100.0
+        },
+        {
+          "no": "三.2",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  z=−1 为 3 阶极点，f(z)=z^{3}+z^{2}+1。",
+            "f(−1)=1，f′(z)=3z^{2}+2z，f′(−1)=1",
+            "f″(z)=6z+2，f″(−1)=−4",
+            "I=(2πi/2!)·f″(−1)=(2πi/2)(−4)",
+            "=−4πi 。"
+          ],
+          "anchor": {
+            "x": 79,
+            "baseline_y": 382.3,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 79,
+            "y": 369,
+            "w": 330,
+            "h": 140
+          },
+          "avail": {
+            "x": 76,
+            "y": 366,
+            "w": 336,
+            "h": 146
+          },
+          "size_pt": 15.5,
+          "line_pitch": 25.0,
+          "est_lines": 5,
+          "est_total_h": 125.0
+        },
+        {
+          "no": "三.3",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  z^{2}+4=0 得 z=±2i，均在 |z|=3 内。",
+            "Res[f,2i]=e^{2πi}/(4i)=1/(4i)",
+            "Res[f,−2i]=e^{−2πi}/(−4i)=−1/(4i)",
+            "两留数和为 0，故 I=0 。"
+          ],
+          "anchor": {
+            "x": 437,
+            "baseline_y": 146.3,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 437,
+            "y": 136,
+            "w": 326,
+            "h": 78
+          },
+          "avail": {
+            "x": 434,
+            "y": 133,
+            "w": 332,
+            "h": 84
+          },
+          "size_pt": 12.0,
+          "line_pitch": 19.4,
+          "est_lines": 4,
+          "est_total_h": 77.4
+        },
+        {
+          "no": "三.4",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  奇点 z=1/2(一阶), z=−1(二阶)，均在 |z|=2 内。",
+            "Res[f,1/2]=(1/2)/[2(3/2)^{2}]=1/9",
+            "Res[f,−1]=d/dz[z/(2z−1)]|_{z=−1}=−1/9",
+            "和为 0，故 I=0 。"
+          ],
+          "anchor": {
+            "x": 437,
+            "baseline_y": 270.5,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 437,
+            "y": 261,
+            "w": 326,
+            "h": 71
+          },
+          "avail": {
+            "x": 434,
+            "y": 258,
+            "w": 332,
+            "h": 77
+          },
+          "size_pt": 11.0,
+          "line_pitch": 17.7,
+          "est_lines": 4,
+          "est_total_h": 71.0
+        },
+        {
+          "no": "四",
+          "kind": "solution_block",
+          "text_lines": [
+            "解  v=arctan(y/x)，x>0",
+            "v_{x}=−y/(x^{2}+y^{2})，v_{y}=x/(x^{2}+y^{2})",
+            "u_{x}=v_{y}=x/(x^{2}+y^{2})",
+            "u_{y}=−v_{x}=y/(x^{2}+y^{2})",
+            "u=(1/2)ln(x^{2}+y^{2})+C",
+            "f(z)=ln|z|+i arg z+C=Ln z+C",
+            "(其中 C 为实常数)。"
+          ],
+          "anchor": {
+            "x": 437,
+            "baseline_y": 387.9,
+            "mode": "left"
+          },
+          "suggest": {
+            "x": 437,
+            "y": 378,
+            "w": 326,
+            "h": 131
+          },
+          "avail": {
+            "x": 434,
+            "y": 375,
+            "w": 332,
+            "h": 137
+          },
+          "size_pt": 11.5,
+          "line_pitch": 18.5,
+          "est_lines": 7,
+          "est_total_h": 129.8
+        }
+      ]
+    }
+  ]
+}

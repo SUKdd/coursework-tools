@@ -1,0 +1,1229 @@
+{
+ "title": "工程电磁场 · 第二次作业（第二章1）",
+ "questions": [
+  {
+   "no": 1,
+   "type": "单选题",
+   "qid": "question406255820",
+   "stem_text": "极化强度与电场强度成正比的电介质称为（）介质。",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "均匀",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "各向同性",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "线性",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "时变",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 2,
+   "type": "单选题",
+   "qid": "question406255821",
+   "stem_text": "相同场源条件下，均匀电介质中的电场强度值为真空中电场强度值的(）",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "ε",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/c943a1b46946513e21ce668842b998e1.png"
+     ],
+     "local": [
+      "images/img001.png"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/34f828728f221faa627f496819bbd38a.png"
+     ],
+     "local": [
+      "images/img002.png"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/b68d7fde024f49dbc8033e7da28a54b4.png"
+     ],
+     "local": [
+      "images/img003.png"
+     ]
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 3,
+   "type": "单选题",
+   "qid": "question406255822",
+   "stem_text": "电位移矢量D=εo E+P,在真空中P值为(）。",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "正",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "负",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "不确定",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "0",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 4,
+   "type": "单选题",
+   "qid": "question406255823",
+   "stem_text": "电介质在静电场中由于极化,所以在质内部出现(）。",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "自由电荷",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "负电荷",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "电偶极子",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "电流",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 5,
+   "type": "单选题",
+   "qid": "question406255824",
+   "stem_text": "两个相互平行的导体平板构成一个电容器，其电容与(        )无关。",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "A  导体板上的电荷",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "B  平板间的介质",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "D  两个导体板的相对位置",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 6,
+   "type": "单选题",
+   "qid": "question406255825",
+   "stem_text": "已知电位φ=2xy,则电场强度为( )",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/a11402a1efbdc818a0c52c626d5308b2.png"
+     ],
+     "local": [
+      "images/img004.png"
+     ]
+    },
+    {
+     "letter": "B",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/7ca3b6ef07e901f722d2ed98a36aee02.png"
+     ],
+     "local": [
+      "images/img005.png"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/9d2f4e6987919c42eab79104d8a73e13.png"
+     ],
+     "local": [
+      "images/img006.png"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/5e686d57f9f3a891bc075ee33326660d.png"
+     ],
+     "local": [
+      "images/img007.png"
+     ]
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 7,
+   "type": "单选题",
+   "qid": "question406255826",
+   "stem_text": "平板电容器的电容量与极板面积成，与板间距离成(     )。",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "A.正比/正比",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "B.正比/反比",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "C.反比/正比",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "D.反比/反比",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 8,
+   "type": "单选题",
+   "qid": "question406255827",
+   "stem_text": "下列关于电场(力)线表述正确的是(          )",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "A.由正的自由电荷出发，终止于负的自由电荷;",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "B.由正电荷出发，终止于负电荷;",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "C.正电荷逆着电场线运动，负电荷顺着电场线运动;",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "D.电场线闭合",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 9,
+   "type": "单选题",
+   "qid": "question406255828",
+   "stem_text": "电位移表达式D=εE ( )",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "A.在各种媒质中适用;",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "B.在各向异性的介质中适用;",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "C.在各向同性的、线性的均匀的介质中适用;",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "D.都不适用",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 10,
+   "type": "单选题",
+   "qid": "question406255829",
+   "stem_text": "ε0是真空中的介电常数，它的值是(  )。",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "4 ×H/m",
+     "imgs": [
+      "https://mooc1-2.chaoxing.com/ananas/latex/p/1668",
+      "https://p.ananas.chaoxing.com/star3/origin/0e240ea6f460774e7b234d76f9e69c58.png"
+     ],
+     "local": [
+      "images/img008.png",
+      "images/img009.png"
+     ]
+    },
+    {
+     "letter": "B",
+     "text": "4 ×H/m",
+     "imgs": [
+      "https://mooc1-2.chaoxing.com/ananas/latex/p/1668",
+      "https://p.ananas.chaoxing.com/star3/origin/988a90cee30fd7cec8effe344351092c.png"
+     ],
+     "local": [
+      "images/img010.png",
+      "images/img011.png"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "8.85×F/m",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/da5bcef2dfa836011e8b8eceec23da38.png"
+     ],
+     "local": [
+      "images/img012.png"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "8.85×F/m",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/c4819a91df2ed7f24a3b9441f2947e55.png"
+     ],
+     "local": [
+      "images/img013.png"
+     ]
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 11,
+   "type": "单选题",
+   "qid": "question406255830",
+   "stem_text": "空气中半径为R的孤立导体球的电容量为(       )",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "πR2/ε0",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "πε0­R2",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "4πε0R2",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "4πε0R",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 12,
+   "type": "单选题",
+   "qid": "question406255831",
+   "stem_text": "导体在静电平衡下，其内部电场强度(           )",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "为常数",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "为零",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "不为零",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "不确定",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 13,
+   "type": "单选题",
+   "qid": "question406255832",
+   "stem_text": "导体外表面电场强度(          )。",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "只有切向分量",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "只有法向分量",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "具有切向与法向分量",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "恒为零",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 14,
+   "type": "单选题",
+   "qid": "question406255833",
+   "stem_text": "电荷按体密度分布于一个半径为a的球形区域内，其中为常数。试计算球内的电通量密度。",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/b15f67358ea9644002c438dd33fa9f1e.png",
+    "https://p.ananas.chaoxing.com/star3/origin/88e155c722b65e63764447815ddac187.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/9a78a153ab84193681da07b23bb3b7cc.png"
+     ],
+     "local": [
+      "images/img016.png"
+     ]
+    },
+    {
+     "letter": "B",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/ff4da9204ce3ee8c17a6bf42806deabe.png"
+     ],
+     "local": [
+      "images/img017.png"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/721cbc7472eb6c74acd6e601011e3310.png"
+     ],
+     "local": [
+      "images/img018.png"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/f524181bc3ff28eaaab0c6e03e335099.png"
+     ],
+     "local": [
+      "images/img019.png"
+     ]
+    }
+   ],
+   "stem_local": [
+    "images/img014.png",
+    "images/img015.png"
+   ]
+  },
+  {
+   "no": 15,
+   "type": "单选题",
+   "qid": "question406255834",
+   "stem_text": "",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/3cfeb567ecff5ae78b7296721712ea74.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "A",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "B",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "C",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "D",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": [
+    "images/img020.png"
+   ]
+  },
+  {
+   "no": 16,
+   "type": "单选题",
+   "qid": "question406255835",
+   "stem_text": "",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/90617d8ca2cc80335f5a5feb8c5950d4.png",
+    "https://p.ananas.chaoxing.com/star3/origin/054c911a8d83f86db3cf984cc3ffd579.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "A",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "B",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "C",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "D",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": [
+    "images/img021.png",
+    "images/img022.png"
+   ]
+  },
+  {
+   "no": 17,
+   "type": "单选题",
+   "qid": "question406255836",
+   "stem_text": "静电场中两点电荷之间的作用力与两点电荷所带电量(       )",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "之和成正比",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "之和成反比",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "之积成正比",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "之积成反比",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 18,
+   "type": "单选题",
+   "qid": "question406255837",
+   "stem_text": "",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/7d2fb9dcdf234e3c6195348d5d5a64a5.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/2cc230742af9fa70d5bc42bdea25c837.png"
+     ],
+     "local": [
+      "images/img024.png"
+     ]
+    },
+    {
+     "letter": "B",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/3c7b5a3e505a1a914a760f023dacba42.png"
+     ],
+     "local": [
+      "images/img025.png"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/715d5b40d9be56601c151dda0d142a72.png"
+     ],
+     "local": [
+      "images/img026.png"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/715d5b40d9be56601c151dda0d142a72.png"
+     ],
+     "local": [
+      "images/img027.png"
+     ]
+    }
+   ],
+   "stem_local": [
+    "images/img023.png"
+   ]
+  },
+  {
+   "no": 19,
+   "type": "单选题",
+   "qid": "question406255838",
+   "stem_text": "在静电场中下面正确的表达式是(   )",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/cc7d0363de3f78b1ac6f70053c14c736.png"
+     ],
+     "local": [
+      "images/img028.png"
+     ]
+    },
+    {
+     "letter": "B",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/b5fa7fbf1d12cfac7b49a1eb341f9079.png"
+     ],
+     "local": [
+      "images/img029.png"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/ab2c3ed33331e296c3262de2d0677092.png"
+     ],
+     "local": [
+      "images/img030.png"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/ca53a6f1db1814a984919655a2a1e8ea.png"
+     ],
+     "local": [
+      "images/img031.png"
+     ]
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 20,
+   "type": "单选题",
+   "qid": "question406255839",
+   "stem_text": "",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/d50b8c9b0e77f38717b596d550c3ef59.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "A",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "B",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "C",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "D",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": [
+    "images/img032.png"
+   ]
+  },
+  {
+   "no": 21,
+   "type": "单选题",
+   "qid": "question406255840",
+   "stem_text": "有一半径为a的无限长带电导体圆柱，表面电荷密度为 ，求各区域内带电导体产生的电场强度",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/218e33c8acc87d33dc643f5b8c7b29ec.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "r>a,E=0,r<a,E=0",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "r>a,,r<a,E=0",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/0a76d6309763d1b5a7ef4c8298c92fe1.png"
+     ],
+     "local": [
+      "images/img034.png"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "r<a,,r>a,E=0",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/0a76d6309763d1b5a7ef4c8298c92fe1.png"
+     ],
+     "local": [
+      "images/img035.png"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "r>a,,r<a,E=0",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/b9619d2eed785ef71fbc4a3e624d8fb3.png"
+     ],
+     "local": [
+      "images/img036.png"
+     ]
+    }
+   ],
+   "stem_local": [
+    "images/img033.png"
+   ]
+  },
+  {
+   "no": 22,
+   "type": "单选题",
+   "qid": "question406255841",
+   "stem_text": "半径为、介电常数为的球形电介质内的极化强度为，式中的为常数。(3)根据高斯定律求介质球外的电场强度。",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/09a2b465557e2a93a0082002580c1789.png",
+    "/sqp/imgV2?f=b1ac4f4267129d9290537904dfa47529.doc",
+    "https://p.ananas.chaoxing.com/star3/origin/e3e7f0e8d795373177188ae14f3a3bea.png",
+    "https://p.ananas.chaoxing.com/star3/origin/8638047b3467ace7c8f9e4b18825b170.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/23f676377560cabe7084625a3885b34a.png"
+     ],
+     "local": [
+      "images/img041.png"
+     ]
+    },
+    {
+     "letter": "B",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/fcb78921c1fa76ac53738b091f0fa9d6.png"
+     ],
+     "local": [
+      "images/img042.png"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/c759ffff1d9677acd23b59a2bc818ee3.png"
+     ],
+     "local": [
+      "images/img043.png"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/68f8687ab08f4d39f4c5ee7245e3a1bc.png"
+     ],
+     "local": [
+      "images/img044.png"
+     ]
+    }
+   ],
+   "stem_local": [
+    "images/img037.png",
+    "images/img039.png",
+    "images/img040.png"
+   ]
+  },
+  {
+   "no": 23,
+   "type": "单选题",
+   "qid": "question406255842",
+   "stem_text": "半径为、介电常数为的球形电介质内的极化强度为，式中的为常数。(1)计算极化电荷体密度",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/ebea451af90dadbd73ed44ec5fa4599b.png",
+    "https://p.ananas.chaoxing.com/star3/origin/9a2ace864c2dc9f36edd1b250f7f714a.png",
+    "https://p.ananas.chaoxing.com/star3/origin/75c3ee32e5383de56cb27c82806f4ee2.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/d43d3545a5d29797d7fd430e03ba5c57.png"
+     ],
+     "local": [
+      "images/img048.png"
+     ]
+    },
+    {
+     "letter": "B",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/01e76b9682b5642c7610a4a9e0fc7320.png"
+     ],
+     "local": [
+      "images/img049.png"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/47c862e182f9621cc1c0aa7672cf5efb.png"
+     ],
+     "local": [
+      "images/img050.png"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "0",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": [
+    "images/img045.png",
+    "images/img046.png",
+    "images/img047.png"
+   ]
+  },
+  {
+   "no": 24,
+   "type": "单选题",
+   "qid": "question406255843",
+   "stem_text": "半径为、介电常数为的球形电介质内的极化强度为，式中的为常数。计算自由电荷体密度",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/ebea451af90dadbd73ed44ec5fa4599b.png",
+    "https://p.ananas.chaoxing.com/star3/origin/9a2ace864c2dc9f36edd1b250f7f714a.png",
+    "https://p.ananas.chaoxing.com/star3/origin/75c3ee32e5383de56cb27c82806f4ee2.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/d43d3545a5d29797d7fd430e03ba5c57.png"
+     ],
+     "local": [
+      "images/img054.png"
+     ]
+    },
+    {
+     "letter": "B",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/01e76b9682b5642c7610a4a9e0fc7320.png"
+     ],
+     "local": [
+      "images/img055.png"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/47c862e182f9621cc1c0aa7672cf5efb.png"
+     ],
+     "local": [
+      "images/img056.png"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "0",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": [
+    "images/img051.png",
+    "images/img052.png",
+    "images/img053.png"
+   ]
+  },
+  {
+   "no": 25,
+   "type": "单选题",
+   "qid": "question406255844",
+   "stem_text": "半径为、介电常数为的球形电介质内的极化强度为，式中的为常数。(3)根据高斯定律求介质球内的电场强度。",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/09a2b465557e2a93a0082002580c1789.png",
+    "/sqp/imgV2?f=b1ac4f4267129d9290537904dfa47529.doc",
+    "https://p.ananas.chaoxing.com/star3/origin/e3e7f0e8d795373177188ae14f3a3bea.png",
+    "https://p.ananas.chaoxing.com/star3/origin/8638047b3467ace7c8f9e4b18825b170.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/23f676377560cabe7084625a3885b34a.png"
+     ],
+     "local": [
+      "images/img061.png"
+     ]
+    },
+    {
+     "letter": "B",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/fcb78921c1fa76ac53738b091f0fa9d6.png"
+     ],
+     "local": [
+      "images/img062.png"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/c759ffff1d9677acd23b59a2bc818ee3.png"
+     ],
+     "local": [
+      "images/img063.png"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/0b5e3b8b3abc7207c444549a1338e98a.png"
+     ],
+     "local": [
+      "images/img064.png"
+     ]
+    }
+   ],
+   "stem_local": [
+    "images/img057.png",
+    "images/img059.png",
+    "images/img060.png"
+   ]
+  },
+  {
+   "no": 26,
+   "type": "判断题",
+   "qid": "question406255845",
+   "stem_text": "已知静电场中一闭合面上的电通密度(电位移D的通量为零，并不意味该面上每一点的D一定为零。",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "对",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "错",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 27,
+   "type": "判断题",
+   "qid": "question406255846",
+   "stem_text": "一个点电荷Q放在球形高斯面中心处。如果此电荷被移开原来的球心，但仍在球内，则通过这个球面的电通量将会改变。",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "对",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "错",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 28,
+   "type": "判断题",
+   "qid": "question406255847",
+   "stem_text": "根据虚位移原理，假定各带电体的电荷维持不变与假定各带电体的电位维持不变，两种情况下所求得的广义力的结果应该是相等的。",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "对",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "错",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 29,
+   "type": "判断题",
+   "qid": "question406255848",
+   "stem_text": "矢量F=(Ax+B)ex可表示一个静电场的电场强度(其中A与B均为常数)。",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "对",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "错",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 30,
+   "type": "判断题",
+   "qid": "question406255849",
+   "stem_text": "分布电荷电场求解依据是电场服从叠加定理。",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "对",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "错",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 31,
+   "type": "判断题",
+   "qid": "question406255850",
+   "stem_text": "在两种理想电介质分界面，E的切向分量连续，D的法向分量连续。",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "对",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "错",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 32,
+   "type": "判断题",
+   "qid": "question406255851",
+   "stem_text": "在静电场中电场强度相等的区域，电位亦处处相等。电位相等处，电场强度也相等。",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "对",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "错",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  }
+ ]
+}

@@ -1,0 +1,749 @@
+{
+ "title": "工程电磁场 · 第五次作业（第三章）",
+ "questions": [
+  {
+   "no": 1,
+   "type": "单选题",
+   "qid": "question406332515",
+   "stem_text": "用镜像法求解静电场边值问题时，判断镜像电荷的选取是否正确的根据是 (  )。",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "A.镜像电荷是否对称",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "B.电位ψ所满足的方程是否改变",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "C.边界条件是否改变",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "D.同时选择B和C",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 2,
+   "type": "单选题",
+   "qid": "question406332516",
+   "stem_text": "一半径为R=10cm的金属半球，置于真空中一无限大接地导电平板上，在球外离半球的球心为d=30cm处，有一电量为q=1uC的点电荷，如图所示，用镜像法求点电荷q受力有几个镜像电荷?",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/d0a537eab690ab23e5bbf613b3fbc8ec.png",
+    "https://p.ananas.chaoxing.com/star3/origin/a232953e42113ecf3873f175bb640f9a.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "1",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "2",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "3",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "4",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": [
+    "images/img001.png",
+    "images/img002.png"
+   ]
+  },
+  {
+   "no": 3,
+   "type": "单选题",
+   "qid": "question406332517",
+   "stem_text": "",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/733091edffb7c5bf83c446d035e9115e.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "2个",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "4个",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "5个",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "6个",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": [
+    "images/img003.png"
+   ]
+  },
+  {
+   "no": 4,
+   "type": "单选题",
+   "qid": "question406332518",
+   "stem_text": "",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/207c0df1433aab583900fd75e7959f5a.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/3425f182040301c112352720efbd78e7.png"
+     ],
+     "local": [
+      "images/img005.png"
+     ]
+    },
+    {
+     "letter": "B",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/2fc72753c017b4c65bbb349f865ae5e9.png"
+     ],
+     "local": [
+      "images/img006.png"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/5cb54ff9f65afb560931ba5a2d0beaca.png"
+     ],
+     "local": [
+      "images/img007.png"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/cd198f3cc78eebf242278d3f946a5770.png"
+     ],
+     "local": [
+      "images/img008.png"
+     ]
+    }
+   ],
+   "stem_local": [
+    "images/img004.png"
+   ]
+  },
+  {
+   "no": 5,
+   "type": "单选题",
+   "qid": "question406332519",
+   "stem_text": "",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/0b10efd4141823f50f3456bfee5ab2ee.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "V,0.042N",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/dcbf1829ecf8844d2f07a3ff0bd54c9c.png"
+     ],
+     "local": [
+      "images/img010.png"
+     ]
+    },
+    {
+     "letter": "B",
+     "text": ",0.17N",
+     "imgs": [
+      "https://mooc1-1.chaoxing.com/ananas/latex/p/3584610"
+     ],
+     "local": [
+      "images/img011.png"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "V,0.042N",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/2ad915746604b3869d7e406221de235e.png"
+     ],
+     "local": [
+      "images/img012.png"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": ",0.17N",
+     "imgs": [
+      "https://mooc1-1.chaoxing.com/ananas/latex/p/3584608"
+     ],
+     "local": [
+      "images/img013.png"
+     ]
+    }
+   ],
+   "stem_local": [
+    "images/img009.png"
+   ]
+  },
+  {
+   "no": 6,
+   "type": "单选题",
+   "qid": "question406332520",
+   "stem_text": "一个电荷量为q、质量为m的小带电体，放置在无限大导体平面的下方，与平面相距h。欲使带电体受到的静电力恰好与重力平衡，电荷量q应是多少?(设m=0.001kg,h=0.01m)",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/2c55a56ca7058e57ca49d2089239b177.png"
+     ],
+     "local": [
+      "images/img014.png"
+     ]
+    },
+    {
+     "letter": "B",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/95b3482e3276320123206f94f1552cce.png"
+     ],
+     "local": [
+      "images/img015.png"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/f8715abd586a25ad84a858c63398268e.png"
+     ],
+     "local": [
+      "images/img016.png"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/953d584337ba43bddfae6d2f8eaf519c.png"
+     ],
+     "local": [
+      "images/img017.png"
+     ]
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 7,
+   "type": "单选题",
+   "qid": "question406332521",
+   "stem_text": "点电荷q对无限大接地导体平面的镜像，导体平面上总的感应电荷为",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "等于 q",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "等于 -q",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "等于0",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "等于无穷大",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 8,
+   "type": "单选题",
+   "qid": "question406332522",
+   "stem_text": "点电荷对无限大接地导体平面的镜像，原点荷q，所在位置与导体平面距离h，则镜像电荷大小q’位置h’的值是多少。",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "q’=-q，h’=-h",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "q’=q，h’=h",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "q’=q，h’=-h",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "q’=-q，h’=h",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 9,
+   "type": "单选题",
+   "qid": "question406332523",
+   "stem_text": "以为函数   为待求量边值问题中，设f(s)、f1(s)、f2(s)都为边界点s的点函数，则所谓第一类边值问题是指给定",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/0b5931ab70244465af9fa1a185480e2a.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/8b583e6fd7de9027756f6df45ca453cd.png"
+     ],
+     "local": [
+      "images/img019.png"
+     ]
+    },
+    {
+     "letter": "B",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/e4f279cdb6e1ceeadefb26579ce5a85c.png"
+     ],
+     "local": [
+      "images/img020.png"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/a9b168f2726acd6a3c8e3fe13d841204.png"
+     ],
+     "local": [
+      "images/img021.png"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "以上都对",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": [
+    "images/img018.png"
+   ]
+  },
+  {
+   "no": 10,
+   "type": "单选题",
+   "qid": "question406332524",
+   "stem_text": "线电荷对无限大接地导体平面的镜像，沿y轴方向的无限长直线电荷位于无限大接地导体平面上方，相距h，单位长度带电量为    ，与点电荷对无限大接地导体平面的镜像类似分析，可知其镜像电荷仍是无限长线电荷。镜像电荷的密度和位置分别为",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/39add4cee67ff98fc84f188b942a5262.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/322c4ac02c04cf2af16adc1bb31fabaa.png"
+     ],
+     "local": [
+      "images/img023.png"
+     ]
+    },
+    {
+     "letter": "B",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/38cdbaf099e8057d7b9720b72732e474.png"
+     ],
+     "local": [
+      "images/img024.png"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/8b5bd2b7cc314b1439f1e89e3f3f5a77.png"
+     ],
+     "local": [
+      "images/img025.png"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/4a2c1dd416263577f1fdb3c22395ee25.png"
+     ],
+     "local": [
+      "images/img026.png"
+     ]
+    }
+   ],
+   "stem_local": [
+    "images/img022.png"
+   ]
+  },
+  {
+   "no": 11,
+   "type": "单选题",
+   "qid": "question406332525",
+   "stem_text": "点电荷q对于相对垂直的两块接地半无限导体平面，点电荷q位于第一象限内，则有几个镜像电荷。",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "2",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "3",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "4",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "5",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 12,
+   "type": "单选题",
+   "qid": "question406332526",
+   "stem_text": "点电荷对接地导体球面的镜像，点电荷q位于一个半径为a的接地导体球外，与球心距离为d。点电荷q将在导体球面上产生感应电荷，导体球外的电位就由点电荷和感应电荷共同产生。则镜像电荷大小q’和位置d’为",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/7cfa7b665fc3aa385656fb3152784c61.png"
+     ],
+     "local": [
+      "images/img027.png"
+     ]
+    },
+    {
+     "letter": "B",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/b19833b33333957e6a46b9486243edd3.png"
+     ],
+     "local": [
+      "images/img028.png"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/cdf1d169a7807fd1020575037fae4799.png"
+     ],
+     "local": [
+      "images/img029.png"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/73894cd1e56763b318989e1b4af15796.png"
+     ],
+     "local": [
+      "images/img030.png"
+     ]
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 13,
+   "type": "单选题",
+   "qid": "question406332527",
+   "stem_text": "线电荷对接地导体圆柱面的镜像法，可以用来分析半径相同、带有等量异号电荷的平行无限长直导体圆柱周围的电场问题。半径都为a的两个平行导体圆柱的横截面，它们的轴线间距为2h，单位长度分别带电荷   和   -  。两平行圆柱导体的电轴相距为2b，电轴的位置b为",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/1fc080d82174af931b6846635af8fa27.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/d239d67b18d8fcb7377b9dbbc8a19a2c.png"
+     ],
+     "local": [
+      "images/img032.png"
+     ]
+    },
+    {
+     "letter": "B",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/cf2725cf34b474445592824b0f06880d.png"
+     ],
+     "local": [
+      "images/img033.png"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/83afa0dbffb797f38a5c4087656829a6.png"
+     ],
+     "local": [
+      "images/img034.png"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/669b30dd4b3653d8fb9cc31da328cc15.png"
+     ],
+     "local": [
+      "images/img035.png"
+     ]
+    }
+   ],
+   "stem_local": [
+    "images/img031.png"
+   ]
+  },
+  {
+   "no": 14,
+   "type": "判断题",
+   "qid": "question406332528",
+   "stem_text": "应用分离变量法求解电、磁场问题时，要求整个场域内媒质必须均匀。",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "对",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "错",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 15,
+   "type": "判断题",
+   "qid": "question406332529",
+   "stem_text": "应用分离变量法求解电、磁场问题时，整个场域内可以有多种媒质，但每一种媒质必须为线性。",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "对",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "错",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 16,
+   "type": "判断题",
+   "qid": "question406332530",
+   "stem_text": "泊松方程和拉普拉斯方程都适用于有源区域。( )",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "对",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "错",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 17,
+   "type": "判断题",
+   "qid": "question406332531",
+   "stem_text": "静电场的边值问题，在每一类的边界条件下，泊松方程或拉普拉斯方程的解都是唯一的。(  )",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "对",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "错",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 18,
+   "type": "判断题",
+   "qid": "question406332532",
+   "stem_text": "设真空中某一区域内电位函数，式中A为常数，x与y为区域内各点的直角坐标，则该区域内的电荷体密度为零。",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/a0fd50bc3c9a0127512c44f2bfe547e7.png",
+    "https://p.ananas.chaoxing.com/star3/origin/47f58cee2ac8fcd1cd6332e02c51d11d.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "对",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "错",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": [
+    "images/img036.png",
+    "images/img037.png"
+   ]
+  },
+  {
+   "no": 19,
+   "type": "判断题",
+   "qid": "question406332533",
+   "stem_text": "",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/6e4a91c1c7d7e53a9df462f144e57461.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "对",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "错",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": [
+    "images/img038.png"
+   ]
+  },
+  {
+   "no": 20,
+   "type": "判断题",
+   "qid": "question406332534",
+   "stem_text": "点电荷在球外，接地导体球面上的感应电荷的分布是不均匀的，靠近电荷q的一侧密度大些，球面上的总的感应电荷等于所设置的镜像电荷。",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "对",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "错",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  }
+ ]
+}

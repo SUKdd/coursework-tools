@@ -1,0 +1,1051 @@
+{
+ "title": "工程电磁场 · 第一次作业（第一章）",
+ "questions": [
+  {
+   "no": 1,
+   "type": "单选题",
+   "qid": "question406111616",
+   "stem_text": "",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/ddba9c575bff924a521b7ee5c4a71854.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "A",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "B",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "C",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "D",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": [
+    "images/img001.png"
+   ]
+  },
+  {
+   "no": 2,
+   "type": "单选题",
+   "qid": "question406111617",
+   "stem_text": "",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/ec852aa56d62deaef499363387f8def3.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "3",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "2",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "5",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "1",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": [
+    "images/img002.png"
+   ]
+  },
+  {
+   "no": 3,
+   "type": "单选题",
+   "qid": "question406111618",
+   "stem_text": "",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/0392cb21ac0b7de0987d9dce49af4450.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "A",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "B",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "C",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "D",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": [
+    "images/img003.png"
+   ]
+  },
+  {
+   "no": 4,
+   "type": "单选题",
+   "qid": "question406111619",
+   "stem_text": "",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/5e6e125a57aa6751f6b89c2af94129b8.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "A",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "B",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "C",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "D",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": [
+    "images/img004.png"
+   ]
+  },
+  {
+   "no": 5,
+   "type": "单选题",
+   "qid": "question406111620",
+   "stem_text": "",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/c04e539a1c17956ca1822fdc89f8477e.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "A",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "B",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "C",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "D",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": [
+    "images/img005.png"
+   ]
+  },
+  {
+   "no": 6,
+   "type": "单选题",
+   "qid": "question406111621",
+   "stem_text": "",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/7ad6b7bd50eb93d8198cb8a7e68d63a2.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "A",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "B",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "C",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "D",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": [
+    "images/img006.png"
+   ]
+  },
+  {
+   "no": 7,
+   "type": "单选题",
+   "qid": "question406111622",
+   "stem_text": "",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/e6e979cbb5703d5dee4272686985a320.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "A",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "B",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "C",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "D",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": [
+    "images/img007.png"
+   ]
+  },
+  {
+   "no": 8,
+   "type": "单选题",
+   "qid": "question406111623",
+   "stem_text": "",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/3b9e13e2c10091ed7c070daa9403c819.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "A",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "B",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "C",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "D",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": [
+    "images/img008.png"
+   ]
+  },
+  {
+   "no": 9,
+   "type": "单选题",
+   "qid": "question406111624",
+   "stem_text": "",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/b22ac9ff3311354e5138d62fc139ce91.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "A",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "B",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "C",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "D",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": [
+    "images/img009.png"
+   ]
+  },
+  {
+   "no": 10,
+   "type": "单选题",
+   "qid": "question406111625",
+   "stem_text": "",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/83fb4bc8c5f2f7af4edbfa4ef910343d.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "A",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "B",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "C",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "D",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": [
+    "images/img010.png"
+   ]
+  },
+  {
+   "no": 11,
+   "type": "单选题",
+   "qid": "question406111626",
+   "stem_text": "",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/dd6af8ff96c85f0834480aed40fba492.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "A",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "B",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "C",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "D",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": [
+    "images/img011.png"
+   ]
+  },
+  {
+   "no": 12,
+   "type": "单选题",
+   "qid": "question406111627",
+   "stem_text": "",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/a7725d3d7ebff746fde30df60bd2640a.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "A",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "B",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "C",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "D",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": [
+    "images/img012.png"
+   ]
+  },
+  {
+   "no": 13,
+   "type": "单选题",
+   "qid": "question406111628",
+   "stem_text": "",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/31411d522b42d97c660c0af8498918df.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "1",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "0",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/e22093ae240b735131586d6d128b3b44.png"
+     ],
+     "local": [
+      "images/img014.png"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/f19a0228ccb0d1c480a25423a165ac41.png"
+     ],
+     "local": [
+      "images/img015.png"
+     ]
+    }
+   ],
+   "stem_local": [
+    "images/img013.png"
+   ]
+  },
+  {
+   "no": 14,
+   "type": "单选题",
+   "qid": "question406111629",
+   "stem_text": "",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/d92f342a3b597f48b1d4aa570bfe72de.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "1",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "0",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/2201c0f50cf864bf9fae4b77a2d507a4.png"
+     ],
+     "local": [
+      "images/img017.png"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/e22093ae240b735131586d6d128b3b44.png"
+     ],
+     "local": [
+      "images/img018.png"
+     ]
+    }
+   ],
+   "stem_local": [
+    "images/img016.png"
+   ]
+  },
+  {
+   "no": 15,
+   "type": "单选题",
+   "qid": "question406111630",
+   "stem_text": "",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/57b200ad6d1b7dd277415e29146d5aba.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "π",
+     "imgs": [
+      "https://mooc1-1.chaoxing.com/ananas/latex/p/3847"
+     ],
+     "local": [
+      "images/img020.png"
+     ]
+    },
+    {
+     "letter": "B",
+     "text": "2π",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/16a84624fa7b95da8c6af2acc87a314c.png"
+     ],
+     "local": [
+      "images/img021.png"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "4π",
+     "imgs": [
+      "https://mooc1-1.chaoxing.com/ananas/latex/p/3847"
+     ],
+     "local": [
+      "images/img022.png"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "π",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/3eab4a975987432b63db30e951e9c202.jpg"
+     ],
+     "local": [
+      "images/img023.jpg"
+     ]
+    }
+   ],
+   "stem_local": [
+    "images/img019.png"
+   ]
+  },
+  {
+   "no": 16,
+   "type": "单选题",
+   "qid": "question406111631",
+   "stem_text": "",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/fe87410048dafcfb018dd94390835353.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "π",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/b3288bc459505ded24d530bdf37a26c4.png"
+     ],
+     "local": [
+      "images/img025.png"
+     ]
+    },
+    {
+     "letter": "B",
+     "text": "4π",
+     "imgs": [
+      "https://mooc1-1.chaoxing.com/ananas/latex/p/220681"
+     ],
+     "local": [
+      "images/img026.png"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "0",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "π",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/7a89bd647e80dc2c569483da1412bbf8.jpg",
+      "https://mooc1-1.chaoxing.com/ananas/latex/p/220681"
+     ],
+     "local": [
+      "images/img027.jpg",
+      "images/img028.png"
+     ]
+    }
+   ],
+   "stem_local": [
+    "images/img024.png"
+   ]
+  },
+  {
+   "no": 17,
+   "type": "单选题",
+   "qid": "question406111632",
+   "stem_text": "矢量场的散度在直角坐标下的表示形式为( )",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/3d248953403e6aebea96910b0f3c858e.png"
+     ],
+     "local": [
+      "images/img029.png"
+     ]
+    },
+    {
+     "letter": "B",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/065eec8cfa0741b708dc4eaf4bc51adf.png"
+     ],
+     "local": [
+      "images/img030.png"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/0fb50c07b17cecbd454f70002cbf2178.png"
+     ],
+     "local": [
+      "images/img031.png"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/150206b3914fb6c880362ae4ce5da03b.png"
+     ],
+     "local": [
+      "images/img032.png"
+     ]
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 18,
+   "type": "单选题",
+   "qid": "question406111633",
+   "stem_text": "斯托克斯定理的表达式为( )",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "A、",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/1ae27d22fab440516b69714f57d18327.png"
+     ],
+     "local": [
+      "images/img033.png"
+     ]
+    },
+    {
+     "letter": "B",
+     "text": "B、",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/584f1314fcd14b9bbf9eb6cb4312a2ce.png"
+     ],
+     "local": [
+      "images/img034.png"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "C、",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/d<学号>fac6ffbbcb52490e6bad4.png"
+     ],
+     "local": [
+      "images/img035.png"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "D、",
+     "imgs": [
+      "https://p.cldisk.com/star3/origin/1ae27d22fab440516b69714f57d18327.png"
+     ],
+     "local": [
+      "images/img036.png"
+     ]
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 19,
+   "type": "单选题",
+   "qid": "question406111634",
+   "stem_text": "在圆柱坐标中,一点的位置由 (4,1200,3) 定出,求该点在球坐标中的坐标. (     )",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "(5,53.10,120 0)",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "(5,36.90,1200)",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "(5,53.10,600)",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "(5,36.90,600)",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 20,
+   "type": "单选题",
+   "qid": "question406111635",
+   "stem_text": "",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/8a99c69c84a184648d9d4a28e8b0f93c.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "A",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "B",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "C",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "D",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": [
+    "images/img037.png"
+   ]
+  },
+  {
+   "no": 21,
+   "type": "判断题",
+   "qid": "question406111636",
+   "stem_text": "描绘物理状态空间分布的标量函数和矢量函数,在时间为一定值的情况下,它们是唯一的。",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "对",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "错",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 22,
+   "type": "判断题",
+   "qid": "question406111637",
+   "stem_text": "标量场的梯度运算和矢量场的旋度运算都是矢量。( )",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "对",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "错",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 23,
+   "type": "判断题",
+   "qid": "question406111638",
+   "stem_text": "研究一个矢量场,只要研究它的旋度误就可确定该矢量场的性质。",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "对",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "错",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 24,
+   "type": "判断题",
+   "qid": "question406111639",
+   "stem_text": "仅有散度源而无旋度源的矢量场,线积分与路径无关,是保守场。( )",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "对",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "错",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 25,
+   "type": "判断题",
+   "qid": "question406111640",
+   "stem_text": "标量场的梯度是一矢量 场,表示某一点处标量场的变化率。 ( )",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "对",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "错",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 26,
+   "type": "判断题",
+   "qid": "question406111641",
+   "stem_text": "如果已知区域 V 中的场, 根据散度定理即可求出边界 S 上的场,反之亦然。",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "对",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "错",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 27,
+   "type": "判断题",
+   "qid": "question406111642",
+   "stem_text": "如果已知区域 S 中的场,根据旋度定理即可求出边界 l 上的场,反之亦然。",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "对",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "错",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 28,
+   "type": "判断题",
+   "qid": "question406111643",
+   "stem_text": "任何梯度场一定是无旋场。",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "对",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "错",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 29,
+   "type": "判断题",
+   "qid": "question406111644",
+   "stem_text": "任一矢量场可以表示为另一矢量场的旋度      。",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "对",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "错",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 30,
+   "type": "判断题",
+   "qid": "question406111645",
+   "stem_text": "任一矢量场可以表示为某一标量场的梯度      。",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "对",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "错",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  }
+ ]
+}

@@ -1,0 +1,961 @@
+{
+ "title": "工程电磁场 · 第三次作业（第二章2）",
+ "questions": [
+  {
+   "no": 1,
+   "type": "单选题",
+   "qid": "question406257959",
+   "stem_text": "根据欧姆定律的微分形式，线性导体媒质中体电流密度正比于(      )",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "A.电压",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "B.电流",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "C.磁场强度",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "D.电场强度",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 2,
+   "type": "单选题",
+   "qid": "question406257960",
+   "stem_text": "恒定电流电场中的J，在导电媒质与电介质的分界面处，连续的是( )",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "J",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "J的法向分量",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "J的切向分量",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "不可能连续",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 3,
+   "type": "单选题",
+   "qid": "question406257961",
+   "stem_text": "地表附近，晴天大气平均电场强度E为120V/m平均电流密度J为4xA/m²。则大的电导率是(    )。+",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/186d4da0b24abd64224984dfe0afa577.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "4.8x西门子",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/7ee3f248e8bac3d4740f89e809950289.png"
+     ],
+     "local": [
+      "images/img002.png"
+     ]
+    },
+    {
+     "letter": "B",
+     "text": "3x西门子",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/71b1dfab7086bb5ff7551350c9cf7417.png"
+     ],
+     "local": [
+      "images/img003.png"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "C.西门子",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/a2b1c6d0f9b2811eb114018c3532ea47.png"
+     ],
+     "local": [
+      "images/img004.png"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "D.4.8西门子",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": [
+    "images/img001.png"
+   ]
+  },
+  {
+   "no": 4,
+   "type": "单选题",
+   "qid": "question406257962",
+   "stem_text": "在恒定电场中，电流密度的闭合面积分等于(     )",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "电荷之和",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "电流之和",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "非零常数",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "零",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 5,
+   "type": "单选题",
+   "qid": "question406257963",
+   "stem_text": "在理想导体与理想介质的分界面处，电场强度的(         )",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "法向分量为零",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "法向分量连续",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "切向分量连续不为0",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "切向分量为零<br><br>",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 6,
+   "type": "单选题",
+   "qid": "question406257964",
+   "stem_text": "电流由良导体进入不良导体时，电流密度的法向分量(       )",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "大小不变",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "大小不定",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "变小",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "变大",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 7,
+   "type": "单选题",
+   "qid": "question406257965",
+   "stem_text": "恒定电流场中，方程0适用于",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/90e80bc0ca83ed38a606a0f0e260d7a1.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "任何区域",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "电源以外任何的区域",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "C、电源以外电导率为常数的区域",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "电源内部",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": [
+    "images/img005.png"
+   ]
+  },
+  {
+   "no": 8,
+   "type": "单选题",
+   "qid": "question406257966",
+   "stem_text": "",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/33d50382aadf375c2492d18ecada6a8c.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "A",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "B",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "C",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "D",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": [
+    "images/img006.png"
+   ]
+  },
+  {
+   "no": 9,
+   "type": "单选题",
+   "qid": "question406257967",
+   "stem_text": "",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/54db60cc20ea85b81ef75d05cb025435.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "A",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "B",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "C",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "D",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": [
+    "images/img007.png"
+   ]
+  },
+  {
+   "no": 10,
+   "type": "单选题",
+   "qid": "question406257968",
+   "stem_text": "",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/6f971f29211a7bae637cb7ea0e4a9952.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "A",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "B",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "C",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "D",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": [
+    "images/img008.png"
+   ]
+  },
+  {
+   "no": 11,
+   "type": "单选题",
+   "qid": "question406257969",
+   "stem_text": "电源以外恒定电流场基体方程的微分形式说明它是",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "有散无旋场",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "无散无旋场",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "无散有旋场",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "有散有旋\nA、 A\nB、 B\nC、 C\nD、 D",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 12,
+   "type": "单选题",
+   "qid": "question406257970",
+   "stem_text": "求同轴电缆的绝缘电阻。设内外的半径分别为a 、b，长度为l ，其间媒质的电导率为σ、介电常数为ε",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/433fdbccca43cbd971392f96542d0689.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "",
+     "imgs": [
+      "https://mooc2-ans.chaoxing.com/ananas/latex/p/3595706"
+     ],
+     "local": [
+      "images/img010.png"
+     ]
+    },
+    {
+     "letter": "B",
+     "text": "",
+     "imgs": [
+      "https://mooc2-ans.chaoxing.com/ananas/latex/p/3595704"
+     ],
+     "local": [
+      "images/img011.png"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "",
+     "imgs": [
+      "https://mooc2-ans.chaoxing.com/ananas/latex/p/3595707"
+     ],
+     "local": [
+      "images/img012.png"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "",
+     "imgs": [
+      "https://mooc2-ans.chaoxing.com/ananas/latex/p/3595708"
+     ],
+     "local": [
+      "images/img013.png"
+     ]
+    }
+   ],
+   "stem_local": [
+    "images/img009.png"
+   ]
+  },
+  {
+   "no": 13,
+   "type": "单选题",
+   "qid": "question406257971",
+   "stem_text": "在一块厚度为h 的导电板上， 由两个半径为r1 和 r2 的圆弧和夹角为 的两半径割出的一段环形导电媒质，如图所示。计算沿 方向的两电极之间的电阻。设导电媒质的电导率为σ。",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/fc49e49b851b45faf0be939f6576e66f.png",
+    "https://p.cldisk.com/star3/origin/a74cde88be961a009b461762257f9d1a.jpg",
+    "https://p.ananas.chaoxing.com/star3/origin/8380e583e3c0af85570c97d2d520540f.png",
+    "https://p.ananas.chaoxing.com/star3/origin/1ca5ae50334698b14045c4e704830696.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "",
+     "imgs": [
+      "https://mooc2-ans.chaoxing.com/ananas/latex/p/3595738"
+     ],
+     "local": [
+      "images/img018.png"
+     ]
+    },
+    {
+     "letter": "B",
+     "text": "",
+     "imgs": [
+      "https://mooc2-ans.chaoxing.com/ananas/latex/p/3595739"
+     ],
+     "local": [
+      "images/img019.png"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "",
+     "imgs": [
+      "https://mooc2-ans.chaoxing.com/ananas/latex/p/3595731"
+     ],
+     "local": [
+      "images/img020.png"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "",
+     "imgs": [
+      "https://mooc2-ans.chaoxing.com/ananas/latex/p/3595741"
+     ],
+     "local": [
+      "images/img021.png"
+     ]
+    }
+   ],
+   "stem_local": [
+    "images/img014.png",
+    "images/img015.jpg",
+    "images/img016.png",
+    "images/img017.png"
+   ]
+  },
+  {
+   "no": 14,
+   "type": "单选题",
+   "qid": "question406257972",
+   "stem_text": "在一块厚度为h 的导电板上， 由两个半径为r1 和 r2 的圆弧和夹角为 的两半径割出的一段环形导电媒质，如图所示。计算两圆弧面之间的电阻。设导电媒质的电导率为σ。",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/fc49e49b851b45faf0be939f6576e66f.png",
+    "https://p.ananas.chaoxing.com/star3/origin/07020ff1aba07256443c66f7b3e8192f.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "",
+     "imgs": [
+      "https://mooc2-ans.chaoxing.com/ananas/latex/p/3595738"
+     ],
+     "local": [
+      "images/img024.png"
+     ]
+    },
+    {
+     "letter": "B",
+     "text": "",
+     "imgs": [
+      "https://mooc2-ans.chaoxing.com/ananas/latex/p/3595739"
+     ],
+     "local": [
+      "images/img025.png"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "",
+     "imgs": [
+      "https://mooc2-ans.chaoxing.com/ananas/latex/p/3595731"
+     ],
+     "local": [
+      "images/img026.png"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "",
+     "imgs": [
+      "https://mooc2-ans.chaoxing.com/ananas/latex/p/3595741"
+     ],
+     "local": [
+      "images/img027.png"
+     ]
+    }
+   ],
+   "stem_local": [
+    "images/img022.png",
+    "images/img023.png"
+   ]
+  },
+  {
+   "no": 15,
+   "type": "单选题",
+   "qid": "question406257973",
+   "stem_text": "在一块厚度为h 的导电板上， 由两个半径为r1 和 r2 的圆弧和夹角为 的两半径割出的一段环形导电媒质，如图所示。计算沿厚度方向的两电极之间的电阻。设导电媒质的电导率为σ。",
+   "stem_imgs": [
+    "https://mooc2-ans.chaoxing.com/ananas/latex/p/2621",
+    "https://p.cldisk.com/star3/origin/07020ff1aba07256443c66f7b3e8192f.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "",
+     "imgs": [
+      "https://mooc2-ans.chaoxing.com/ananas/latex/p/3595738"
+     ],
+     "local": [
+      "images/img030.png"
+     ]
+    },
+    {
+     "letter": "B",
+     "text": "",
+     "imgs": [
+      "https://mooc2-ans.chaoxing.com/ananas/latex/p/3595739"
+     ],
+     "local": [
+      "images/img031.png"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "",
+     "imgs": [
+      "https://mooc2-ans.chaoxing.com/ananas/latex/p/3595731"
+     ],
+     "local": [
+      "images/img032.png"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "",
+     "imgs": [
+      "https://mooc2-ans.chaoxing.com/ananas/latex/p/3595741"
+     ],
+     "local": [
+      "images/img033.png"
+     ]
+    }
+   ],
+   "stem_local": [
+    "images/img028.png",
+    "images/img029.png"
+   ]
+  },
+  {
+   "no": 16,
+   "type": "单选题",
+   "qid": "question406257974",
+   "stem_text": "电导率为σ的导电媒质中的恒定电场满足:",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/354fa68e42175a23db17d362af2c92c0.png"
+     ],
+     "local": [
+      "images/img034.png"
+     ]
+    },
+    {
+     "letter": "B",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/c8fa3d9ae596e09205f02655a0e49506.png"
+     ],
+     "local": [
+      "images/img035.png"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/0cb9e2466f52922458dca9ce6224d4d1.png"
+     ],
+     "local": [
+      "images/img036.png"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "其他",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 17,
+   "type": "单选题",
+   "qid": "question406257975",
+   "stem_text": "在恒定电场中，电流密度的闭合面积分等于（　　）",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "电荷之和",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "电流之和",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "非零常数",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "0",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 18,
+   "type": "单选题",
+   "qid": "question406257976",
+   "stem_text": "恒定电流场中电流密度和电场强度满足关系式.,它是电路理论中：",
+   "stem_imgs": [
+    "https://p.ananas.chaoxing.com/star3/origin/193a23f995d605f8bbceb22847a59d25.png"
+   ],
+   "options": [
+    {
+     "letter": "A",
+     "text": "基尔霍夫电压定律的微分形式。",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "基尔霍夫电流定律的微分形式。",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "C",
+     "text": "欧姆定律的微分形式。",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "D",
+     "text": "焦耳定律的微分形式。",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": [
+    "images/img037.png"
+   ]
+  },
+  {
+   "no": 19,
+   "type": "单选题",
+   "qid": "question406257977",
+   "stem_text": "电导率为σ的导电媒质中的恒定电场满足：",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/2e547bf286df8563837e4e4229f6591f.png"
+     ],
+     "local": [
+      "images/img038.png"
+     ]
+    },
+    {
+     "letter": "B",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/20e5f061f3f5be6a784e310a1c6eb4a8.png"
+     ],
+     "local": [
+      "images/img039.png"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/6ded856ae68acc8bac73647200244c9a.png"
+     ],
+     "local": [
+      "images/img040.png"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "其他",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 20,
+   "type": "单选题",
+   "qid": "question406257978",
+   "stem_text": "下面哪个是欧姆定律的微分形式，",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/14ab5464b3857fc12f9abb0f7dc54d86.png"
+     ],
+     "local": [
+      "images/img041.png"
+     ]
+    },
+    {
+     "letter": "B",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/ef2a4db7ce326271168f9cc13500e331.png"
+     ],
+     "local": [
+      "images/img042.png"
+     ]
+    },
+    {
+     "letter": "C",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/dd1e74d9ddd872e3aaa003e1e8dc4429.png"
+     ],
+     "local": [
+      "images/img043.png"
+     ]
+    },
+    {
+     "letter": "D",
+     "text": "",
+     "imgs": [
+      "https://p.ananas.chaoxing.com/star3/origin/3f1e6aeca63b889047b017672ad6907e.png"
+     ],
+     "local": [
+      "images/img044.png"
+     ]
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 21,
+   "type": "判断题",
+   "qid": "question406257979",
+   "stem_text": "电流密度的方向是正电荷的运动方向。",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "对",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "错",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 22,
+   "type": "判断题",
+   "qid": "question406257980",
+   "stem_text": "电流是由电荷做定向运动形成的。",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "对",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "错",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 23,
+   "type": "判断题",
+   "qid": "question406257981",
+   "stem_text": "对于线性和各向同性的导电媒质，媒质内任意一点的电流密度矢量J和电场强度E成正比。",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "对",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "错",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 24,
+   "type": "判断题",
+   "qid": "question406257982",
+   "stem_text": "电荷是守恒的，它既不能被创造，也不能被消失，只能从一个物体转移到另一个物体或者从物体的一部分转移到另一部分。",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "对",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "错",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  },
+  {
+   "no": 25,
+   "type": "判断题",
+   "qid": "question406257983",
+   "stem_text": "静电比拟的理论依据是亥姆霍兹定理。",
+   "stem_imgs": [],
+   "options": [
+    {
+     "letter": "A",
+     "text": "对",
+     "imgs": [],
+     "local": []
+    },
+    {
+     "letter": "B",
+     "text": "错",
+     "imgs": [],
+     "local": []
+    }
+   ],
+   "stem_local": []
+  }
+ ]
+}
